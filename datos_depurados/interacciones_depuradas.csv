@@ -1,0 +1,208 @@
+﻿id_interaccion,id_usuario,timestamp,canal,tipo,texto,tema,sentimiento,idioma,pais,estado,ciudad,dispositivo,longitud_texto,reacciones_recibidas,etiquetas,es_huerfano
+I0001825,U000852,2026-10-28 16:59:03+00:00,facebook,comentario,¿Alguien conoce bandas locales de la región?,musica,0.86,es,méxico,yucatán,mérida,Android,44,2,,False
+I0004013,U000176,2026-10-28 12:00:28+00:00,instagram,mensaje,"Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",eventos_convenciones,0.23,es,perú,lima,lima,Android,58,5,juegos|reglas|aviso,False
+I0003658,U000285,2026-10-16 22:29:37+00:00,twitter/x,comentario,¿Quién juega esta noche? Armamos sala.,videojuegos,0.69,es,méxico,cdmx,ciudad de méxico,Android,38,0,,False
+I0000521,U000849,2026-11-06 22:51:00+00:00,instagram,comentario,¿Dónde consiguen buen material para fursuit sin gastar tanto?,fursuits,0.56,es,méxico,nuevo león,monterrey,Android,61,3,evento|arte|aviso,False
+I0004553,U000828,2026-10-13 04:45:29+00:00,facebook,mensaje,¿Dónde consiguen buen material para fursuit sin gastar tanto?,fursuits,0.19,es,,,,Android,61,4,musica,False
+I0001675,U000169,2026-10-18 02:15:40+00:00,facebook,mensaje,"El servidor del juego estuvo caído toda la tarde, qué fastidio.",videojuegos,-0.59,es,méxico,veracruz,veracruz,Android,63,1,aviso|reglas|musica,False
+I0005882,U000361,2026-10-26 06:53:00+00:00,instagram,mensaje,Gracias a los admins por resolver el conflicto rápido.,reglas_moderacion,0.87,es,méxico,nuevo león,monterrey,iOS,54,1,,False
+I0009892,U000495,2026-10-25 23:29:02+00:00,tiktok,respuesta_encuesta,"Me encantó el arte que compartieron hoy, el estilo es buenísimo.",arte_comisiones,0.83,es,méxico,jalisco,guadalajara,Escritorio,64,3,,False
+I0005926,U000259,2026-11-07 21:14:24+00:00,telegram,reaccion,,eventos_convenciones,-0.2,es,méxico,jalisco,guadalajara,iOS,65,1,evento|reglas|aviso,False
+I0003151,U000002,2026-10-21 13:47:32+00:00,tiktok,mensaje,¿Quién juega esta noche? Armamos sala.,videojuegos,0.61,es,méxico,jalisco,guadalajara,Android,38,2,juegos,False
+I0001140,U001006,2026-10-27 12:35:27+00:00,telegram,comentario,¿Quién juega esta noche? Armamos sala.,videojuegos,0.34,es,,,,iOS,38,0,juegos,False
+I0003734,U000329,2026-10-13 18:58:01+00:00,telegram,respuesta_encuesta,"Abro comisiones esta semana, escríbanme por privado.",arte_comisiones,0.35,es,méxico,yucatán,mérida,Escritorio,52,7,,False
+I0003815,U000208,2026-10-24 15:07:56+00:00,telegram,respuesta_encuesta,"Abro comisiones esta semana, escríbanme por privado.",arte_comisiones,0.68,es,méxico,nuevo león,monterrey,Android,52,1,humor|juegos,False
+I0001655,U000477,2026-10-19 23:08:50+00:00,twitter/x,mensaje,"Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",eventos_convenciones,0.85,es,méxico,guanajuato,león,Web,58,7,evento|juegos,False
+I0001170,U000002,2026-10-25 16:55:54+00:00,twitter/x,respuesta_encuesta,"El servidor del juego estuvo caído toda la tarde, qué fastidio.",videojuegos,-0.64,es,méxico,jalisco,guadalajara,Escritorio,63,0,aviso|arte|humor,False
+I0008752,U000002,2026-10-19 09:35:09+00:00,tiktok,comentario,¿Alguien conoce bandas locales de la región?,musica,0.17,es,méxico,jalisco,guadalajara,iOS,44,2,evento|musica|reglas,False
+I0002678,U000845,2026-10-20 01:42:53+00:00,instagram,mensaje,"Buen aviso sobre estafas de comisiones, gracias.",seguridad_privacidad,0.67,es,méxico,veracruz,veracruz,Android,48,1,musica,False
+I0005314,U000678,2026-10-10 21:46:17+00:00,twitter/x,comentario,"Abro comisiones esta semana, escríbanme por privado.",arte_comisiones,0.65,es,méxico,nuevo león,monterrey,Android,52,1,evento|humor|aviso,False
+I0003753,U000483,2026-10-30 10:53:48+00:00,telegram,mensaje,Gracias a los admins por resolver el conflicto rápido.,reglas_moderacion,0.44,es,méxico,nuevo león,monterrey,Android,54,0,humor|juegos,False
+I0003457,U000521,2026-10-25 03:16:42+00:00,facebook,reaccion,,fursuits,0.76,es,méxico,baja california,tijuana,Android,61,0,evento|humor|arte,False
+I0003484,U000483,2026-10-12 21:37:54+00:00,telegram,mensaje,Pagué una comisión hace semanas y el artista no responde.,arte_comisiones,-0.77,es,méxico,nuevo león,monterrey,Android,57,3,evento|reglas,False
+I0006483,U000375,2026-10-19 19:02:48+00:00,facebook,mensaje,"Alguien filtró capturas privadas del grupo, necesitamos más seguridad.",seguridad_privacidad,-0.79,es,méxico,cdmx,ciudad de méxico,Web,70,3,aviso|arte,False
+I0004340,U000997,2026-10-26 16:59:39+00:00,facebook,mensaje,Me gusta que ahora haya reglas claras en el grupo.,reglas_moderacion,0.19,es,méxico,veracruz,veracruz,iOS,50,3,musica|aviso|reglas,False
+I0009198,U000002,2026-10-26 08:55:11+00:00,facebook,respuesta_encuesta,"Les comparto mi playlist para dibujar, está bien chida.",musica,0.63,es,méxico,jalisco,guadalajara,iOS,55,1,,False
+I0009578,U000285,2026-10-28 12:23:30+00:00,telegram,reaccion,,reglas_moderacion,0.42,es,méxico,cdmx,ciudad de méxico,Android,54,2,arte|reglas,False
+I0002267,U001044,2026-10-16 11:23:13+00:00,instagram,comentario,Gracias a los admins por resolver el conflicto rápido.,reglas_moderacion,0.77,es,méxico,yucatán,mérida,Android,54,5,arte|reglas|aviso,False
+I0001490,U000078,2026-10-31 17:19:51+00:00,discord,mensaje,"La última meet estuvo increíble, gracias a quienes organizaron.",eventos_convenciones,0.94,es,méxico,yucatán,mérida,Android,63,4,,False
+I0006917,U000641,2026-10-29 09:50:28+00:00,telegram,comentario,"Vi que están usando arte sin dar créditos, eso no está bien.",arte_comisiones,-0.52,es,méxico,yucatán,mérida,Android,60,0,juegos,False
+I0009772,U000145,2026-10-15 18:55:32+00:00,telegram,mensaje,El lugar de la reunión quedó muy lejos para quienes venimos de otros estados.,eventos_convenciones,-0.79,es,méxico,cdmx,ciudad de méxico,Android,77,2,evento|arte,False
+I0001041,U000878,2026-10-18 21:05:57+00:00,instagram,reaccion,,videojuegos,0.65,es,méxico,querétaro,querétaro,Android,38,5,evento|musica|humor,False
+I0006253,U000350,2026-10-21 05:06:26+00:00,facebook,comentario,Me gusta que ahora haya reglas claras en el grupo.,reglas_moderacion,0.28,es,méxico,yucatán,mérida,Escritorio,50,0,juegos|evento|arte,False
+I0008670,U000172,2026-10-14 09:06:54+00:00,twitter/x,mensaje,"Recomiendo este RPG indie, tiene temática de animales.",videojuegos,0.52,es,colombia,cundinamarca,bogotá,iOS,54,4,juegos|arte,False
+I0001877,U000654,2026-10-23 08:53:52+00:00,instagram,mensaje,Hay demasiado spam en el grupo últimamente.,reglas_moderacion,-0.55,es,méxico,jalisco,guadalajara,Android,43,1,humor,False
+I0004809,U001057,2026-10-16 10:27:23+00:00,instagram,mensaje,"Recomiendo este RPG indie, tiene temática de animales.",videojuegos,0.46,es,méxico,jalisco,guadalajara,Android,54,7,evento|juegos,False
+I0000054,U000661,2026-11-02 21:28:51+00:00,telegram,mensaje,Siento que la moderación tarda mucho en responder.,reglas_moderacion,-0.6,es,méxico,puebla,puebla,Android,50,2,,False
+I0001291,U000002,2026-11-08 23:25:39+00:00,instagram,mensaje,"Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",eventos_convenciones,0.7,es,méxico,jalisco,guadalajara,Android,58,3,evento|arte|reglas,False
+I0001404,U000924,2026-11-06 15:38:28+00:00,telegram,mensaje,Me gusta que ahora haya reglas claras en el grupo.,reglas_moderacion,0.66,es,méxico,quintana roo,cancún,iOS,50,2,reglas|evento|arte,False
+I0002061,U000259,2026-10-30 23:46:13+00:00,telegram,reaccion,,arte_comisiones,0.55,es,méxico,jalisco,guadalajara,iOS,64,2,,False
+I0003471,U000103,2026-11-01 18:24:47+00:00,tiktok,comentario,"Abro comisiones esta semana, escríbanme por privado.",arte_comisiones,0.34,es,argentina,buenos aires,buenos aires,Android,52,0,,False
+I0005108,U000558,2026-10-20 22:44:02+00:00,tiktok,comentario,¿Recomiendan algún artista para una referencia de fursona?,arte_comisiones,0.8,es,méxico,quintana roo,cancún,Android,58,2,,False
+I0001050,U000002,2026-11-03 04:02:49+00:00,telegram,comentario,"Abro comisiones esta semana, escríbanme por privado.",arte_comisiones,0.83,es,méxico,jalisco,guadalajara,iOS,52,0,,False
+I0005540,U000150,2026-10-23 12:56:14+00:00,facebook,comentario,Recuerden no compartir su ubicación exacta en público.,seguridad_privacidad,0.56,es,méxico,veracruz,veracruz,Android,54,1,humor|musica,False
+I0003609,U000208,2026-11-07 15:36:37+00:00,telegram,reaccion,,seguridad_privacidad,0.8,es,méxico,nuevo león,monterrey,iOS,48,0,humor|musica|reglas,False
+I0000118,U000840,2026-10-20 13:11:18+00:00,discord,mensaje,"Cambiaron la fecha del evento otra vez, así es imposible planear.",eventos_convenciones,-0.89,es,méxico,nuevo león,monterrey,Android,65,0,musica,False
+I0008424,U000659,2026-10-12 10:57:53+00:00,facebook,mensaje,¿Quién juega esta noche? Armamos sala.,videojuegos,0.33,es,méxico,chihuahua,chihuahua,Web,38,0,aviso|reglas|humor,False
+I0009441,U000868,2026-10-26 14:07:43+00:00,facebook,mensaje,¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.,eventos_convenciones,0.75,es,,,,Android,77,3,musica|aviso,False
+I0007745,U000884,2026-10-22 01:58:07+00:00,instagram,mensaje,"Alguien filtró capturas privadas del grupo, necesitamos más seguridad.",seguridad_privacidad,-0.72,es,,,,Escritorio,70,1,musica,False
+I0003982,U000425,2026-11-08 10:04:56+00:00,facebook,mensaje,Gracias a los admins por resolver el conflicto rápido.,reglas_moderacion,0.73,es,méxico,veracruz,veracruz,Android,54,0,reglas|aviso,False
+I0003120,U000257,2026-10-30 13:15:13+00:00,facebook,mensaje,"Me encantó el arte que compartieron hoy, el estilo es buenísimo.",arte_comisiones,0.41,es,méxico,baja california,tijuana,Android,64,6,aviso,False
+I0005805,U001007,2026-10-14 05:07:12+00:00,discord,reaccion,,reglas_moderacion,0.28,es,méxico,yucatán,mérida,Android,54,1,evento,False
+I0006597,U000495,2026-10-15 00:15:10+00:00,telegram,reaccion,,videojuegos,0.79,es,méxico,jalisco,guadalajara,Android,38,0,arte|evento|humor,False
+I0003117,U000012,2026-11-04 18:11:17+00:00,facebook,mensaje,Gracias a los admins por resolver el conflicto rápido.,reglas_moderacion,0.28,es,méxico,quintana roo,cancún,Android,54,2,arte,False
+I0002297,U000124,2026-11-04 02:28:43+00:00,twitter/x,mensaje,¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.,eventos_convenciones,0.47,es,méxico,puebla,puebla,Android,77,0,,False
+I0007261,U000678,2026-11-03 20:26:27+00:00,facebook,reaccion,,memes_humor,0.18,es,méxico,nuevo león,monterrey,Android,45,0,humor|reglas,False
+I0007887,U000507,2026-11-08 23:50:15+00:00,telegram,mensaje,Gracias a los admins por resolver el conflicto rápido.,reglas_moderacion,0.65,es,méxico,quintana roo,cancún,iOS,54,0,,False
+I0006210,U000660,2026-10-30 23:12:18+00:00,facebook,respuesta_encuesta,"Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",eventos_convenciones,0.61,es,méxico,querétaro,querétaro,iOS,58,1,evento,False
+I0007455,U000139,2026-10-21 20:56:56+00:00,twitter/x,mensaje,Me gusta que ahora haya reglas claras en el grupo.,reglas_moderacion,0.46,es,,,,Android,50,0,evento,False
+I0009106,U000924,2026-10-31 14:40:30+00:00,telegram,mensaje,¿Dónde consiguen buen material para fursuit sin gastar tanto?,fursuits,0.41,es,méxico,quintana roo,cancún,Android,61,5,reglas|aviso|humor,False
+I0000822,U000483,2026-10-19 07:45:51+00:00,facebook,reaccion,,musica,0.37,es,méxico,nuevo león,monterrey,Android,55,2,humor|reglas|juegos,False
+I0007812,U000865,2026-10-25 10:40:30+00:00,telegram,mensaje,Hay demasiado spam en el grupo últimamente.,reglas_moderacion,-0.88,es,méxico,cdmx,ciudad de méxico,Escritorio,43,3,,False
+I0009750,U000145,2026-10-17 17:18:44+00:00,telegram,comentario,Gracias a los admins por resolver el conflicto rápido.,reglas_moderacion,0.8,es,méxico,cdmx,ciudad de méxico,Android,54,0,,False
+I0009486,U000169,2026-10-23 18:47:47+00:00,facebook,mensaje,Hay demasiado spam en el grupo últimamente.,reglas_moderacion,-0.29,es,méxico,veracruz,veracruz,Web,43,1,arte|evento,False
+I0006869,U000581,2026-11-05 16:46:51+00:00,tiktok,mensaje,"Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",eventos_convenciones,0.51,es,méxico,cdmx,ciudad de méxico,iOS,58,0,evento|musica,False
+I0004273,U000483,2026-11-05 17:42:54+00:00,telegram,comentario,"El servidor del juego estuvo caído toda la tarde, qué fastidio.",videojuegos,-0.46,es,méxico,nuevo león,monterrey,Android,63,6,reglas|aviso|musica,False
+I0005148,U000169,2026-10-16 16:02:15+00:00,telegram,reaccion,,videojuegos,0.6,es,méxico,veracruz,veracruz,Android,38,0,musica,False
+I0006485,U000440,2026-11-07 22:17:20+00:00,telegram,comentario,"Me encantó el arte que compartieron hoy, el estilo es buenísimo.",arte_comisiones,0.27,es,méxico,cdmx,ciudad de méxico,Escritorio,64,1,reglas|evento,False
+I0001639,U000642,2026-10-16 12:58:09+00:00,facebook,mensaje,Me gusta que ahora haya reglas claras en el grupo.,reglas_moderacion,0.18,es,méxico,yucatán,mérida,Android,50,2,juegos|evento,False
+I0003493,U000213,2026-10-12 14:35:53+00:00,twitter/x,comentario,"La última meet estuvo increíble, gracias a quienes organizaron.",eventos_convenciones,0.83,es,méxico,puebla,puebla,Android,63,0,aviso|juegos,False
+I0004670,U000286,2026-11-03 22:37:32+00:00,tiktok,respuesta_encuesta,¿Recomiendan algún artista para una referencia de fursona?,arte_comisiones,0.89,es,colombia,cundinamarca,bogotá,iOS,58,4,arte,False
+I0000129,U000002,2026-10-10 02:00:45+00:00,telegram,reaccion,,videojuegos,0.92,es,méxico,jalisco,guadalajara,Android,54,7,juegos|aviso,False
+I0009087,U000738,2026-11-07 20:08:28+00:00,facebook,respuesta_encuesta,Recuerden no compartir su ubicación exacta en público.,seguridad_privacidad,0.76,es,méxico,campeche,campeche,Android,54,2,,False
+I0001892,U000868,2026-10-29 15:36:56+00:00,instagram,comentario,"El servidor del juego estuvo caído toda la tarde, qué fastidio.",videojuegos,-0.59,es,,,,Android,63,2,,False
+I0001754,U000002,2026-11-07 22:10:09+00:00,twitter/x,mensaje,"Les comparto mi playlist para dibujar, está bien chida.",musica,0.34,es,méxico,jalisco,guadalajara,Android,55,6,arte|reglas,False
+I0004463,U000759,2026-10-26 18:13:10+00:00,telegram,mensaje,¿Dónde consiguen buen material para fursuit sin gastar tanto?,fursuits,0.83,es,méxico,yucatán,mérida,Web,61,8,,False
+I0004617,U000598,2026-10-15 13:24:55+00:00,facebook,mensaje,"La última meet estuvo increíble, gracias a quienes organizaron.",eventos_convenciones,0.25,es,méxico,baja california,tijuana,Escritorio,63,7,evento|reglas|juegos,False
+I0003451,U000380,2026-10-27 09:37:49+00:00,instagram,rsvp_evento,¿Recomiendan algún artista para una referencia de fursona?,arte_comisiones,0.5,es,méxico,nuevo león,monterrey,Android,58,3,juegos|reglas,False
+I0002648,U000308,2026-10-13 20:10:19+00:00,instagram,mensaje,"Mejor sticker pack de la semana, sin discusión.",memes_humor,0.35,es,méxico,cdmx,ciudad de méxico,iOS,47,0,evento|juegos,False
+I0002089,U000058,2026-10-25 01:37:59+00:00,instagram,reaccion,,videojuegos,0.33,es,méxico,cdmx,ciudad de méxico,Android,38,3,musica|arte|humor,False
+I0002663,U000235,2026-11-02 01:36:08+00:00,facebook,respuesta_encuesta,Pagué una comisión hace semanas y el artista no responde.,arte_comisiones,-0.81,es,méxico,veracruz,veracruz,Escritorio,57,0,juegos,False
+I0002939,U000036,2026-10-22 16:56:28+00:00,telegram,reaccion,,arte_comisiones,0.27,es,,,,Android,52,5,humor|musica,False
+I0005443,U001012,2026-10-26 20:34:44+00:00,telegram,mensaje,Gracias a los admins por resolver el conflicto rápido.,reglas_moderacion,0.56,es,méxico,querétaro,querétaro,Android,54,5,,False
+I0006746,U000840,2026-10-27 11:07:12+00:00,twitter/x,mensaje,¿Recomiendan algún artista para una referencia de fursona?,arte_comisiones,0.39,es,méxico,nuevo león,monterrey,Android,58,12,,False
+I0001772,U000187,2026-10-12 13:48:59+00:00,instagram,mensaje,Pagué una comisión hace semanas y el artista no responde.,arte_comisiones,-0.47,es,méxico,tabasco,villahermosa,Android,57,1,arte|evento|juegos,False
+I0000635,U000866,2026-10-18 05:58:51+00:00,instagram,reaccion,,fursuits,0.34,es,méxico,puebla,puebla,Android,61,4,evento,False
+I0005001,U000495,2026-10-15 23:53:10+00:00,telegram,mensaje,¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.,eventos_convenciones,0.91,es,méxico,jalisco,guadalajara,Android,77,0,,False
+I0003729,U000944,2026-11-05 15:53:49+00:00,facebook,comentario,"Vi que están usando arte sin dar créditos, eso no está bien.",arte_comisiones,-0.76,es,méxico,nuevo león,monterrey,Android,60,9,evento,False
+I0005379,U000493,2026-10-14 05:56:25+00:00,discord,comentario,Gracias a los admins por resolver el conflicto rápido.,reglas_moderacion,0.65,es,méxico,puebla,puebla,iOS,54,1,aviso,False
+I0001138,U000917,2026-10-25 16:55:38+00:00,telegram,comentario,"Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",eventos_convenciones,0.37,es,méxico,yucatán,mérida,Escritorio,58,0,juegos|evento,False
+I0005754,U000011,2026-10-28 01:14:28+00:00,telegram,mensaje,"Abro comisiones esta semana, escríbanme por privado.",arte_comisiones,0.95,es,,,,Web,52,1,evento|aviso|humor,False
+I0008347,U000477,2026-10-21 02:58:14+00:00,tiktok,mensaje,"Ese chiste ya está muy gastado, cambien de tema.",memes_humor,-0.63,es,méxico,guanajuato,león,Escritorio,48,1,arte|musica,False
+I0001890,U000091,2026-10-27 17:43:35+00:00,facebook,comentario,"Buen aviso sobre estafas de comisiones, gracias.",seguridad_privacidad,0.48,es,méxico,jalisco,guadalajara,iOS,48,1,arte|juegos,False
+I0004350,U000292,2026-10-19 10:03:22+00:00,discord,comentario,Recuerden no compartir su ubicación exacta en público.,seguridad_privacidad,0.61,es,,,,Android,54,0,humor|musica,False
+I0009775,U000381,2026-11-04 03:55:58+00:00,telegram,mensaje,¿Alguien conoce bandas locales de la región?,musica,0.64,es,,,,Escritorio,44,4,reglas,False
+I0007150,U000274,2026-10-16 11:06:04+00:00,telegram,mensaje,"Buen aviso sobre estafas de comisiones, gracias.",seguridad_privacidad,0.93,es,méxico,campeche,campeche,iOS,48,4,juegos,False
+I0007145,U000039,2026-10-19 06:59:10+00:00,telegram,mensaje,"Buen aviso sobre estafas de comisiones, gracias.",seguridad_privacidad,0.42,es,españa,comunidad de madrid,madrid,Web,48,5,arte|reglas,False
+I0005968,U000014,2026-10-19 08:59:15+00:00,facebook,respuesta_encuesta,"Abro comisiones esta semana, escríbanme por privado.",arte_comisiones,0.68,es,méxico,cdmx,ciudad de méxico,iOS,52,1,humor|evento,False
+I0004921,U000002,2026-11-07 01:14:33+00:00,tiktok,mensaje,¿Recomiendan algún artista para una referencia de fursona?,arte_comisiones,0.95,es,méxico,jalisco,guadalajara,iOS,58,1,reglas,False
+I0008309,U000820,2026-10-16 11:39:31+00:00,instagram,comentario,"Vi que están usando arte sin dar créditos, eso no está bien.",arte_comisiones,-0.78,es,colombia,cundinamarca,bogotá,Web,60,1,juegos|arte|aviso,False
+I0005345,U000190,2026-11-04 18:45:43+00:00,telegram,mensaje,Los fursuits profesionales están carísimos para nuestra región.,fursuits,-0.83,es,méxico,veracruz,veracruz,Web,63,3,musica|arte,False
+I0009325,U001045,2026-10-23 10:19:06+00:00,tiktok,comentario,"Vi que están usando arte sin dar créditos, eso no está bien.",arte_comisiones,-0.58,es,méxico,tabasco,villahermosa,Android,60,1,humor,False
+I0004979,U000917,2026-11-04 07:24:21+00:00,telegram,reaccion,,reglas_moderacion,-0.79,es,méxico,yucatán,mérida,iOS,45,7,evento|arte,False
+I0005280,U001055,2026-10-24 14:00:55+00:00,telegram,respuesta_encuesta,"Mejor sticker pack de la semana, sin discusión.",memes_humor,0.86,es,méxico,guanajuato,león,Android,47,2,reglas,False
+I0007619,U000483,2026-10-26 08:57:54+00:00,facebook,mensaje,"Terminé mi cabeza de cartón, ¿qué les parece el resultado?",fursuits,0.9,es,méxico,nuevo león,monterrey,Android,58,1,,False
+I0003502,U000924,2026-10-11 17:12:04+00:00,telegram,comentario,"El servidor del juego estuvo caído toda la tarde, qué fastidio.",videojuegos,-0.61,es,méxico,quintana roo,cancún,Web,63,0,reglas|evento|musica,False
+I0004650,U001064,2026-11-05 03:03:36+00:00,facebook,rsvp_evento,"Terminé mi cabeza de cartón, ¿qué les parece el resultado?",fursuits,0.27,es,méxico,quintana roo,cancún,Android,58,0,juegos|humor|musica,False
+I0005492,U001057,2026-11-05 02:47:50+00:00,telegram,comentario,"Alguien filtró capturas privadas del grupo, necesitamos más seguridad.",seguridad_privacidad,-0.2,es,méxico,jalisco,guadalajara,Android,70,0,juegos,False
+I0005086,U000659,2026-10-26 04:33:04+00:00,tiktok,comentario,Pagué una comisión hace semanas y el artista no responde.,arte_comisiones,-0.81,es,méxico,chihuahua,chihuahua,Escritorio,57,0,arte,False
+I0000401,U000828,2026-11-03 05:47:37+00:00,telegram,mensaje,"Buen aviso sobre estafas de comisiones, gracias.",seguridad_privacidad,0.47,es,,,,Escritorio,48,0,arte|reglas|musica,False
+I0000758,U000653,2026-10-19 03:51:29+00:00,instagram,mensaje,"Vi que están usando arte sin dar créditos, eso no está bien.",arte_comisiones,-0.69,es,méxico,yucatán,mérida,Android,60,2,arte|evento,False
+I0004012,U000916,2026-10-16 11:52:29+00:00,instagram,mensaje,Recuerden no compartir su ubicación exacta en público.,seguridad_privacidad,0.59,es,,,,Escritorio,54,4,,False
+I0003998,U001057,2026-11-06 01:13:20+00:00,facebook,comentario,"Les comparto mi playlist para dibujar, está bien chida.",musica,0.45,es,méxico,jalisco,guadalajara,iOS,55,2,musica|reglas|juegos,False
+I0002418,U000003,2026-10-19 09:07:49+00:00,tiktok,rsvp_evento,"Me encantó el arte que compartieron hoy, el estilo es buenísimo.",arte_comisiones,0.23,es,méxico,nuevo león,monterrey,Web,64,8,evento,False
+I0001747,U000667,2026-11-02 07:59:12+00:00,telegram,comentario,¿Quién juega esta noche? Armamos sala.,videojuegos,0.48,es,méxico,guanajuato,león,iOS,38,0,aviso|evento,False
+I0006966,U000002,2026-10-26 08:58:44+00:00,instagram,respuesta_encuesta,¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.,eventos_convenciones,0.32,es,méxico,jalisco,guadalajara,iOS,77,2,arte|evento|aviso,False
+I0003586,U000951,2026-10-10 05:30:32+00:00,facebook,comentario,"El servidor del juego estuvo caído toda la tarde, qué fastidio.",videojuegos,-0.89,es,méxico,yucatán,mérida,Web,63,5,,False
+I0002882,U000002,2026-10-13 09:18:27+00:00,telegram,mensaje,"Me encantó el arte que compartieron hoy, el estilo es buenísimo.",arte_comisiones,0.72,es,méxico,jalisco,guadalajara,Web,64,3,evento|humor,False
+I0002185,U000578,2026-10-25 15:19:34+00:00,twitter/x,mensaje,"Buen aviso sobre estafas de comisiones, gracias.",seguridad_privacidad,0.6,es,,,,Android,48,6,aviso|arte|reglas,False
+I0007613,U001057,2026-10-11 18:12:43+00:00,telegram,comentario,Recuerden no compartir su ubicación exacta en público.,seguridad_privacidad,0.88,es,méxico,jalisco,guadalajara,iOS,54,2,,False
+I0009158,U001019,2026-10-11 16:40:26+00:00,facebook,mensaje,"La última meet estuvo increíble, gracias a quienes organizaron.",eventos_convenciones,0.61,es,méxico,oaxaca,oaxaca,iOS,63,1,humor|evento|aviso,False
+I0008977,U000053,2026-10-24 23:39:28+00:00,facebook,comentario,"Les comparto mi playlist para dibujar, está bien chida.",musica,0.53,es,colombia,cundinamarca,bogotá,Android,55,3,aviso|musica,False
+I0008541,U000749,2026-10-12 22:17:03+00:00,telegram,mensaje,"Abro comisiones esta semana, escríbanme por privado.",arte_comisiones,0.93,es,,,,Web,52,0,juegos,False
+I0005239,U000511,2026-10-18 19:43:43+00:00,telegram,mensaje,Gracias a los admins por resolver el conflicto rápido.,reglas_moderacion,0.21,es,perú,lima,lima,Android,54,3,arte|aviso,False
+I0001321,U000801,2026-10-23 05:32:40+00:00,facebook,reaccion,,reglas_moderacion,-0.73,es,méxico,yucatán,mérida,Android,50,1,humor|reglas|juegos,False
+I0006813,U000169,2026-10-28 02:20:16+00:00,telegram,reaccion,,fursuits,-0.89,es,méxico,veracruz,veracruz,Android,63,11,humor|aviso|reglas,False
+I0006884,U000002,2026-10-24 20:51:40+00:00,instagram,mensaje,"Recomiendo este RPG indie, tiene temática de animales.",videojuegos,0.42,es,méxico,jalisco,guadalajara,Android,54,0,,False
+I0000321,U000292,2026-10-20 08:54:19+00:00,twitter/x,comentario,¿Dónde consiguen buen material para fursuit sin gastar tanto?,fursuits,0.32,es,,,,iOS,61,0,humor,False
+I0008948,U001037,2026-10-13 06:03:15+00:00,facebook,comentario,Gracias a los admins por resolver el conflicto rápido.,reglas_moderacion,0.69,es,perú,lima,lima,iOS,54,0,juegos|humor,False
+I0009884,U000192,2026-10-29 00:07:40+00:00,instagram,mensaje,¿Dónde consiguen buen material para fursuit sin gastar tanto?,fursuits,0.17,es,méxico,nuevo león,monterrey,Android,61,8,aviso|evento|humor,False
+I0000476,U000749,2026-10-10 23:34:05+00:00,instagram,comentario,Me gusta que ahora haya reglas claras en el grupo.,reglas_moderacion,0.28,es,,,,iOS,50,0,musica|aviso|reglas,False
+I0009698,U000186,2026-10-11 03:25:33+00:00,discord,mensaje,Gracias a los admins por resolver el conflicto rápido.,reglas_moderacion,0.66,es,méxico,quintana roo,cancún,Escritorio,54,8,,False
+I0004134,U000408,2026-10-31 09:45:50+00:00,discord,mensaje,¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.,eventos_convenciones,0.49,es,méxico,yucatán,mérida,Web,77,0,evento|arte|musica,False
+I0007706,U000997,2026-10-29 03:00:08+00:00,instagram,comentario,Los fursuits profesionales están carísimos para nuestra región.,fursuits,-0.46,es,méxico,veracruz,veracruz,Escritorio,63,9,juegos,False
+I0000660,U000423,2026-11-06 09:49:05+00:00,discord,respuesta_encuesta,"Ese chiste ya está muy gastado, cambien de tema.",memes_humor,-0.2,es,méxico,quintana roo,cancún,iOS,48,1,humor,False
+I0009241,U001024,2026-10-18 21:03:07+00:00,facebook,rsvp_evento,"Recomiendo este RPG indie, tiene temática de animales.",videojuegos,0.68,es,argentina,buenos aires,buenos aires,Android,54,7,musica|humor,False
+I0006044,U000523,2026-10-25 01:47:14+00:00,telegram,reaccion,,videojuegos,0.51,es,perú,lima,lima,iOS,38,1,arte|evento|aviso,False
+I0002684,U000329,2026-10-11 14:03:37+00:00,telegram,reaccion,,videojuegos,-0.43,es,méxico,yucatán,mérida,Android,63,1,,False
+I0005097,U000924,2026-10-18 10:32:18+00:00,instagram,mensaje,"El servidor del juego estuvo caído toda la tarde, qué fastidio.",videojuegos,-0.69,es,méxico,quintana roo,cancún,Android,63,0,reglas|humor|juegos,False
+I0006499,U000047,2026-10-16 11:24:01+00:00,telegram,comentario,¿Dónde consiguen buen material para fursuit sin gastar tanto?,fursuits,0.79,es,méxico,tabasco,villahermosa,Android,61,2,,False
+I0009838,U000174,2026-10-26 17:35:59+00:00,instagram,mensaje,"El servidor del juego estuvo caído toda la tarde, qué fastidio.",videojuegos,-0.21,es,méxico,yucatán,mérida,Android,63,3,,False
+I0005591,U001057,2026-10-26 22:43:31+00:00,discord,comentario,"Vi que están usando arte sin dar créditos, eso no está bien.",arte_comisiones,-0.17,es,méxico,jalisco,guadalajara,Escritorio,60,2,arte|musica|humor,False
+I0000208,U001044,2026-11-02 10:07:22+00:00,telegram,respuesta_encuesta,Gracias a los admins por resolver el conflicto rápido.,reglas_moderacion,0.33,es,méxico,yucatán,mérida,Android,54,0,arte|evento,False
+I0008032,U000367,2026-10-28 18:28:38+00:00,telegram,comentario,"Mejor sticker pack de la semana, sin discusión.",memes_humor,0.86,es,méxico,guanajuato,león,Web,47,1,reglas,False
+I0004426,U000258,2026-10-29 08:09:18+00:00,twitter/x,respuesta_encuesta,"Les comparto mi playlist para dibujar, está bien chida.",musica,0.57,es,méxico,nuevo león,monterrey,Android,55,2,,False
+I0004398,U000702,2026-10-23 15:42:42+00:00,discord,respuesta_encuesta,¿Recomiendan algún artista para una referencia de fursona?,arte_comisiones,0.27,es,méxico,cdmx,ciudad de méxico,Web,58,1,,False
+I0010000,U001055,2026-10-13 11:47:07+00:00,tiktok,comentario,"Cambiaron la fecha del evento otra vez, así es imposible planear.",eventos_convenciones,-0.44,es,méxico,guanajuato,león,Android,65,0,arte|humor|aviso,False
+I0009107,U000971,2026-10-22 11:37:58+00:00,telegram,reaccion,,eventos_convenciones,0.84,es,méxico,cdmx,ciudad de méxico,iOS,63,3,musica|evento|humor,False
+I0008465,U000012,2026-10-12 17:30:53+00:00,instagram,mensaje,Este meme me representa completamente jajaja.,memes_humor,0.59,es,méxico,quintana roo,cancún,Escritorio,45,1,aviso|arte,False
+I0009097,U000859,2026-10-25 16:05:13+00:00,tiktok,rsvp_evento,"Abro comisiones esta semana, escríbanme por privado.",arte_comisiones,0.95,es,perú,lima,lima,Android,52,2,arte,False
+I0007801,U000483,2026-10-14 13:20:37+00:00,telegram,comentario,El lugar de la reunión quedó muy lejos para quienes venimos de otros estados.,eventos_convenciones,-0.23,es,méxico,nuevo león,monterrey,Escritorio,77,4,juegos,False
+I0005017,U000112,2026-11-06 08:02:33+00:00,facebook,mensaje,"Vi que están usando arte sin dar créditos, eso no está bien.",arte_comisiones,-0.23,es,,,,Android,60,3,arte,False
+I0006047,U000144,2026-11-03 11:50:33+00:00,facebook,respuesta_encuesta,"Abro comisiones esta semana, escríbanme por privado.",arte_comisiones,0.81,es,méxico,veracruz,veracruz,Android,52,2,humor,False
+I0009069,U000659,2026-10-11 08:28:50+00:00,tiktok,mensaje,"Cambiaron la fecha del evento otra vez, así es imposible planear.",eventos_convenciones,-0.6,es,méxico,chihuahua,chihuahua,Escritorio,65,4,,False
+I0008699,U001000,2026-10-16 09:57:07+00:00,twitter/x,mensaje,¿Alguien conoce bandas locales de la región?,musica,0.31,es,méxico,cdmx,ciudad de méxico,Android,44,11,reglas,False
+I0003778,U000865,2026-10-26 06:13:41+00:00,tiktok,comentario,Me gusta que ahora haya reglas claras en el grupo.,reglas_moderacion,0.49,es,méxico,cdmx,ciudad de méxico,Android,50,3,,False
+I0003156,U000108,2026-10-18 12:22:57+00:00,twitter/x,mensaje,"La última meet estuvo increíble, gracias a quienes organizaron.",eventos_convenciones,0.83,es,perú,lima,lima,iOS,63,1,,False
+I0005170,U000002,2026-10-18 06:50:45+00:00,tiktok,comentario,"El servidor del juego estuvo caído toda la tarde, qué fastidio.",videojuegos,-0.59,es,méxico,jalisco,guadalajara,Android,63,5,humor|evento,False
+I0003139,U000228,2026-10-20 06:39:05+00:00,twitter/x,mensaje,¿Alguien conoce bandas locales de la región?,musica,0.84,es,,,,iOS,44,0,aviso,False
+I0003546,U000717,2026-11-07 04:37:31+00:00,twitter/x,mensaje,"Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",eventos_convenciones,0.32,es,méxico,yucatán,mérida,Android,58,2,musica|arte|evento,False
+I0009778,U000267,2026-10-22 10:48:41+00:00,facebook,rsvp_evento,Este meme me representa completamente jajaja.,memes_humor,0.8,es,colombia,cundinamarca,bogotá,Escritorio,45,0,evento,False
+I0001648,U000948,2026-11-02 18:58:21+00:00,facebook,mensaje,El lugar de la reunión quedó muy lejos para quienes venimos de otros estados.,eventos_convenciones,-0.86,es,méxico,yucatán,mérida,Android,77,0,,False
+I0000232,U000621,2026-10-31 04:03:17+00:00,tiktok,comentario,"Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",eventos_convenciones,0.89,es,méxico,jalisco,guadalajara,Android,58,9,musica|juegos,False
+I0004659,U000015,2026-11-02 02:16:36+00:00,tiktok,mensaje,¿Quién juega esta noche? Armamos sala.,videojuegos,0.29,es,méxico,tabasco,villahermosa,Android,38,0,aviso,False
+I0007691,U000849,2026-11-06 23:37:23+00:00,telegram,reaccion,,arte_comisiones,-0.36,es,méxico,nuevo león,monterrey,Android,57,0,arte|musica|juegos,False
+I0000842,U000436,2026-10-23 04:43:04+00:00,telegram,respuesta_encuesta,Gracias a los admins por resolver el conflicto rápido.,reglas_moderacion,0.63,es,méxico,yucatán,mérida,Android,54,0,evento,False
+I0002486,U000152,2026-10-30 03:14:38+00:00,telegram,respuesta_encuesta,"El servidor del juego estuvo caído toda la tarde, qué fastidio.",videojuegos,-0.53,es,méxico,tabasco,villahermosa,Android,63,0,evento,False
+I0002445,U000154,2026-10-14 02:11:31+00:00,facebook,mensaje,Recuerden no compartir su ubicación exacta en público.,seguridad_privacidad,0.92,es,,,,Android,54,0,,False
+I0009144,U000211,2026-10-13 12:49:16+00:00,discord,comentario,¿Alguien conoce bandas locales de la región?,musica,0.51,es,,,,Web,44,0,aviso|juegos|humor,False
+I0007382,U000865,2026-10-12 16:28:44+00:00,facebook,mensaje,¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.,eventos_convenciones,0.75,es,méxico,cdmx,ciudad de méxico,Android,77,2,juegos,False
+I0004872,U000691,2026-10-19 11:41:02+00:00,telegram,comentario,"Me encantó el arte que compartieron hoy, el estilo es buenísimo.",arte_comisiones,0.67,es,,,,Android,64,6,evento|arte,False
+I0003405,U000257,2026-10-30 05:03:06+00:00,discord,mensaje,Este meme me representa completamente jajaja.,memes_humor,0.8,es,méxico,baja california,tijuana,Android,45,6,,False
+I0002574,U000030,2026-10-20 12:03:33+00:00,twitter/x,comentario,Recuerden no compartir su ubicación exacta en público.,seguridad_privacidad,0.87,es,méxico,yucatán,mérida,iOS,54,1,evento|musica,False
+I0003930,U000849,2026-11-01 05:36:06+00:00,tiktok,reaccion,,seguridad_privacidad,0.45,es,méxico,nuevo león,monterrey,Android,54,14,juegos|humor|aviso,False
+I0002848,U001057,2026-11-08 03:38:44+00:00,telegram,mensaje,¿Quién juega esta noche? Armamos sala.,videojuegos,0.65,es,méxico,jalisco,guadalajara,Escritorio,38,0,,False
+I0004772,U000787,2026-10-17 14:15:35+00:00,facebook,mensaje,"Recomiendo este RPG indie, tiene temática de animales.",videojuegos,0.91,es,méxico,cdmx,ciudad de méxico,iOS,54,1,,False
+I0007439,U000744,2026-11-07 19:50:19+00:00,discord,reaccion,,reglas_moderacion,0.53,es,méxico,yucatán,mérida,Web,50,0,reglas|arte|evento,False
+I0003825,U000468,2026-10-17 02:41:30+00:00,telegram,mensaje,"Me encantó el arte que compartieron hoy, el estilo es buenísimo.",arte_comisiones,0.22,es,argentina,buenos aires,buenos aires,Android,64,1,humor|juegos|reglas,False
+I0004335,U000257,2026-10-27 21:58:49+00:00,telegram,reaccion,,reglas_moderacion,0.32,es,méxico,baja california,tijuana,Android,54,2,humor,False
+I0004353,U000996,2026-10-18 16:29:40+00:00,telegram,mensaje,"Vi que están usando arte sin dar créditos, eso no está bien.",arte_comisiones,-0.31,es,méxico,nuevo león,monterrey,Android,60,0,,False
+I0009326,U001062,2026-11-02 00:46:27+00:00,facebook,mensaje,¿Recomiendan algún artista para una referencia de fursona?,arte_comisiones,0.45,es,,,,Android,58,16,humor|aviso,False
+I0002038,U000002,2026-10-27 05:41:56+00:00,tiktok,comentario,Me gusta que ahora haya reglas claras en el grupo.,reglas_moderacion,0.77,es,méxico,jalisco,guadalajara,iOS,50,4,arte,False
+I0006595,U000361,2026-10-11 09:54:04+00:00,facebook,comentario,Siento que la moderación tarda mucho en responder.,reglas_moderacion,-0.39,es,méxico,nuevo león,monterrey,Android,50,0,musica|evento,False
+I0009799,U000002,2026-10-20 16:30:13+00:00,tiktok,reaccion,,videojuegos,0.74,es,méxico,jalisco,guadalajara,Android,38,0,aviso|humor|juegos,False
+I0007079,U001009,2026-10-24 10:13:47+00:00,telegram,mensaje,"Abro comisiones esta semana, escríbanme por privado.",arte_comisiones,0.92,es,méxico,yucatán,mérida,Web,52,10,,False
+I0004103,U001055,2026-10-24 20:34:11+00:00,facebook,comentario,"Recomiendo este RPG indie, tiene temática de animales.",videojuegos,0.71,es,méxico,guanajuato,león,iOS,54,3,,False
+I0000424,U000521,2026-10-27 10:09:57+00:00,telegram,mensaje,Este meme me representa completamente jajaja.,memes_humor,0.25,es,méxico,baja california,tijuana,Android,45,7,humor|aviso,False
+I0009425,U000917,2026-11-05 02:04:51+00:00,telegram,comentario,¿Dónde consiguen buen material para fursuit sin gastar tanto?,fursuits,0.21,es,méxico,yucatán,mérida,Web,61,11,juegos|aviso,False
+I0009442,U000607,2026-10-23 17:33:12+00:00,telegram,mensaje,Me gusta que ahora haya reglas claras en el grupo.,reglas_moderacion,0.63,es,méxico,quintana roo,cancún,Android,50,4,humor|aviso,False
+I0007246,U001064,2026-11-02 23:05:05+00:00,twitter/x,reaccion,,musica,0.75,es,méxico,quintana roo,cancún,iOS,55,0,juegos,False
+I0005404,U000469,2026-10-20 02:48:38+00:00,telegram,comentario,¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.,eventos_convenciones,0.9,es,méxico,cdmx,ciudad de méxico,iOS,77,3,arte,False
+I0008118,U000137,2026-10-24 07:02:47+00:00,telegram,comentario,"Vi que están usando arte sin dar créditos, eso no está bien.",arte_comisiones,-0.27,es,,,,Android,60,13,humor|juegos|musica,False
+I0004723,U000483,2026-10-10 16:03:38+00:00,facebook,mensaje,Me gusta que ahora haya reglas claras en el grupo.,reglas_moderacion,0.51,es,méxico,nuevo león,monterrey,iOS,50,3,reglas|musica|evento,False
+I0007452,U000914,2026-10-21 18:57:20+00:00,tiktok,mensaje,Hay demasiado spam en el grupo últimamente.,reglas_moderacion,-0.16,es,méxico,guanajuato,león,Android,43,4,arte|aviso,False
+I0007942,U000827,2026-11-03 17:34:42+00:00,telegram,comentario,"Abro comisiones esta semana, escríbanme por privado.",arte_comisiones,0.84,es,méxico,quintana roo,cancún,iOS,52,2,,False
+I0002595,U000568,2026-10-21 15:10:16+00:00,facebook,reaccion,,arte_comisiones,0.82,es,méxico,cdmx,ciudad de méxico,Android,64,0,,False
+I0006685,U000984,2026-11-05 03:01:19+00:00,discord,mensaje,"Me encantó el arte que compartieron hoy, el estilo es buenísimo.",arte_comisiones,0.37,es,méxico,puebla,puebla,Android,64,0,evento|humor,False
+I0007484,U000916,2026-11-06 03:02:05+00:00,instagram,comentario,"Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",eventos_convenciones,0.71,es,,,,iOS,58,6,,False
+I0009032,U000924,2026-11-04 02:49:20+00:00,facebook,respuesta_encuesta,"Ese chiste ya está muy gastado, cambien de tema.",memes_humor,-0.83,es,méxico,quintana roo,cancún,Web,48,0,juegos|evento,False
+I0003123,U000231,2026-10-26 07:24:41+00:00,facebook,reaccion,,arte_comisiones,0.44,es,méxico,guanajuato,león,iOS,52,9,aviso|evento,False
+I0009821,U000966,2026-10-16 10:17:40+00:00,telegram,reaccion,,arte_comisiones,-0.27,es,,,,Android,60,0,arte,False
+I0002237,U000916,2026-10-27 23:28:46+00:00,facebook,reaccion,,memes_humor,0.46,es,,,,iOS,47,7,humor|aviso,False
+I0008319,U000308,2026-11-01 09:35:47+00:00,telegram,respuesta_encuesta,¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.,eventos_convenciones,0.48,es,méxico,cdmx,ciudad de méxico,iOS,77,3,,False
+I0004635,U000483,2026-10-26 08:43:09+00:00,telegram,mensaje,"Ese chiste ya está muy gastado, cambien de tema.",memes_humor,-0.62,es,méxico,nuevo león,monterrey,iOS,48,0,,False
+I0008904,U000863,2026-11-08 18:03:58+00:00,facebook,reaccion,,reglas_moderacion,0.94,es,méxico,cdmx,ciudad de méxico,Web,54,9,arte|humor,False
+I0006181,U000849,2026-10-20 22:11:12+00:00,facebook,mensaje,¿Alguien conoce bandas locales de la región?,musica,0.92,es,méxico,nuevo león,monterrey,Android,44,3,aviso|humor,False
+I0003913,U000537,2026-10-10 22:40:46+00:00,discord,respuesta_encuesta,"Me encantó el arte que compartieron hoy, el estilo es buenísimo.",arte_comisiones,0.2,es,méxico,querétaro,querétaro,Android,64,1,juegos|aviso,False
+I0000716,U000495,2026-10-24 00:19:48+00:00,tiktok,mensaje,Recuerden no compartir su ubicación exacta en público.,seguridad_privacidad,0.88,es,méxico,jalisco,guadalajara,Android,54,10,musica,False
+I0002530,U000002,2026-10-26 02:45:33+00:00,telegram,reaccion,,arte_comisiones,0.23,es,méxico,jalisco,guadalajara,iOS,64,0,aviso|arte,False

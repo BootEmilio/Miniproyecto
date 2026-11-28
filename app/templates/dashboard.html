@@ -1,0 +1,496 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard Analítico | Comunidad Virtual{% endblock %}
+
+{% block body %}
+<div class="min-h-full flex flex-col bg-slate-950">
+    <!-- Navbar superior -->
+    <header class="bg-slate-900/90 backdrop-blur-md border-b border-slate-800 sticky top-0 z-50">
+        <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-indigo-600/20 border border-indigo-500/30 flex items-center justify-center text-indigo-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-base font-bold text-white tracking-tight">Dashboard Analítico</span>
+                        <span class="hidden sm:inline-block ml-2 px-2 py-0.5 text-[10px] font-semibold bg-emerald-950 text-emerald-400 border border-emerald-800 rounded-full">
+                            Tiempo Real
+                        </span>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <!-- WebSocket status in navbar -->
+                    <span id="ws-status-badge" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-emerald-950/80 text-emerald-400 border border-emerald-800 transition-colors shadow-sm">
+                        <span id="ws-status-dot" class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span id="ws-status-text">Conectado</span>
+                    </span>
+                    <span id="ws-latency-badge" class="hidden sm:inline-block text-[11px] font-mono text-slate-400 bg-slate-950 px-2.5 py-1.5 rounded-lg border border-slate-800">Ping: -- ms</span>
+
+                    <div class="flex items-center gap-3">
+                        <div class="text-right hidden md:block">
+                            <div class="text-sm font-semibold text-slate-200">{{ user.nombre_completo or user.username }}</div>
+                            <div class="text-xs text-indigo-400 flex items-center justify-end gap-1">
+                                <span class="capitalize">{{ user.rol }}</span>
+                                <span class="text-slate-600">•</span>
+                                <span class="text-slate-400">{{ user.email }}</span>
+                            </div>
+                        </div>
+                        <div class="w-9 h-9 rounded-full bg-indigo-600 flex items-center justify-center text-white font-bold text-sm shadow-md shadow-indigo-600/30">
+                            {{ (user.nombre_completo or user.username)[:2].upper() }}
+                        </div>
+                    </div>
+
+                    <button onclick="handleLogout()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-red-300 bg-red-950/60 border border-red-800/80 hover:bg-red-900/80 hover:text-white transition-all shadow-sm focus:outline-none focus:ring-2 focus:ring-red-500" title="Cerrar sesión de forma segura">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/>
+                        </svg>
+                        <span>Salir</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="flex-1 max-w-[1600px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+
+        <!-- ============================================================ -->
+        <!-- SECCIÓN A: INDICADORES DINÁMICOS (KPIs) VÍA WEBSOCKETS       -->
+        <!-- ============================================================ -->
+        <div>
+            <div class="flex items-center justify-between mb-4">
+                <h3 class="text-sm font-semibold uppercase tracking-wider text-slate-400 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                    Indicadores Dinámicos en Tiempo Real
+                </h3>
+                <span class="text-[10px] text-slate-500 font-mono" id="ws-event-counter">0 evento(s) recibido(s)</span>
+            </div>
+
+            <!-- Fila de 6 KPIs con actualización en tiempo real -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+                <!-- Total Usuarios -->
+                <div class="kpi-card bg-slate-900 border border-slate-800 rounded-xl p-4 shadow-sm">
+                    <div class="text-[10px] font-medium text-slate-500 uppercase tracking-wider">Total Usuarios</div>
+                    <div class="mt-1.5 text-2xl font-bold text-white transition-all" id="stat-total-usuarios">{{ stats.total_usuarios }}</div>
+                    <div class="mt-0.5 text-[10px] text-slate-600">N = Σ perfiles depurados</div>
+                </div>
+
+                <!-- Usuarios Activos -->
+                <div class="kpi-card bg-slate-900 border border-emerald-900/50 rounded-xl p-4 shadow-sm">
+                    <div class="text-[10px] font-medium text-emerald-500 uppercase tracking-wider">Activos</div>
+                    <div class="mt-1.5 text-2xl font-bold text-emerald-400 transition-all" id="stat-usuarios-activos">{{ stats.usuarios_activos }}</div>
+                    <div class="mt-0.5 text-[10px] text-slate-600">Participación constante</div>
+                </div>
+
+                <!-- En Riesgo -->
+                <div class="kpi-card bg-slate-900 border border-amber-900/50 rounded-xl p-4 shadow-sm bg-gradient-to-br from-slate-900 to-amber-950/20">
+                    <div class="text-[10px] font-medium text-amber-500 uppercase tracking-wider flex items-center gap-1">
+                        <span>En Riesgo</span>
+                        <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-ping"></span>
+                    </div>
+                    <div class="mt-1.5 text-2xl font-bold text-amber-400 transition-all" id="stat-usuarios-riesgo">{{ stats.usuarios_en_riesgo }}</div>
+                    <div class="mt-0.5 text-[10px] text-amber-300/50">%Riesgo = (N_riesgo/N) × 100</div>
+                </div>
+
+                <!-- Total Interacciones -->
+                <div class="kpi-card bg-slate-900 border border-indigo-900/50 rounded-xl p-4 shadow-sm">
+                    <div class="text-[10px] font-medium text-indigo-400 uppercase tracking-wider">Interacciones</div>
+                    <div class="mt-1.5 text-2xl font-bold text-indigo-300 transition-all" id="stat-interacciones">{{ stats.total_interacciones }}</div>
+                    <div class="mt-0.5 text-[10px] text-slate-600">Mensajes y reacciones</div>
+                </div>
+
+                <!-- Sentimiento Promedio -->
+                <div class="kpi-card bg-slate-900 border border-slate-800 rounded-xl p-4 shadow-sm">
+                    <div class="text-[10px] font-medium text-slate-500 uppercase tracking-wider">S̄ Sentimiento</div>
+                    <div class="mt-1.5 text-2xl font-bold text-white transition-all" id="stat-sentimiento">
+                        {{ "+%.2f"|format(stats.sentimiento_promedio) if stats.sentimiento_promedio > 0 else "%.2f"|format(stats.sentimiento_promedio) }}
+                    </div>
+                    <div class="mt-0.5 text-[10px] text-slate-600">S̄ = (1/N) Σ Sᵢ</div>
+                </div>
+
+                <!-- Índice de Salud -->
+                <div class="kpi-card bg-slate-900 border border-cyan-900/50 rounded-xl p-4 shadow-sm bg-gradient-to-br from-slate-900 to-cyan-950/20">
+                    <div class="text-[10px] font-medium text-cyan-400 uppercase tracking-wider">Salud Comunidad</div>
+                    <div class="mt-1.5 text-2xl font-bold text-cyan-300 transition-all" id="stat-indice-salud">
+                        {{ "%.1f"|format(analitica.indice_salud_comunidad) }}
+                    </div>
+                    <div class="mt-0.5 text-[10px] text-cyan-500/60">Iₛ (0-100 pts)</div>
+                </div>
+            </div>
+
+            <!-- Indicadores secundarios -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-3">
+                <div class="bg-slate-900/60 border border-slate-800 rounded-lg px-4 py-3 flex items-center justify-between">
+                    <span class="text-[10px] text-slate-500">σ Desviación</span>
+                    <span class="font-mono text-sm font-semibold text-slate-300" id="stat-desviacion">{{ "%.3f"|format(analitica.desviacion_sentimiento) }}</span>
+                </div>
+                <div class="bg-slate-900/60 border border-slate-800 rounded-lg px-4 py-3 flex items-center justify-between">
+                    <span class="text-[10px] text-slate-500">R̄ Reacciones/Int.</span>
+                    <span class="font-mono text-sm font-semibold text-slate-300" id="stat-reacciones-promedio">{{ "%.2f"|format(analitica.reacciones_promedio) }}</span>
+                </div>
+                <div class="bg-slate-900/60 border border-slate-800 rounded-lg px-4 py-3 flex items-center justify-between">
+                    <span class="text-[10px] text-slate-500">Inactivos</span>
+                    <span class="font-mono text-sm font-semibold text-red-400" id="stat-usuarios-inactivos">{{ stats.usuarios_inactivos }}</span>
+                </div>
+                <div class="bg-slate-900/60 border border-slate-800 rounded-lg px-4 py-3 flex items-center justify-between">
+                    <span class="text-[10px] text-slate-500">% Riesgo</span>
+                    <span class="font-mono text-sm font-semibold text-amber-400" id="stat-tasa-riesgo">{{ "%.1f"|format(analitica.tasa_riesgo_pct) }}%</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- SECCIÓN A: VISUALIZACIONES DINÁMICAS (GRÁFICAS)              -->
+        <!-- ============================================================ -->
+
+        <!-- Fila 1: Gráfica de Barras (Temas) + Gráfica de Dona (Polaridad) -->
+        <div class="grid grid-cols-1 lg:grid-cols-5 gap-4">
+            <!-- Barras por Temas (3/5) -->
+            <div class="lg:col-span-3 bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-xl">
+                <div class="flex items-center justify-between mb-3">
+                    <div>
+                        <h4 class="text-sm font-bold text-white">Interacciones por Tema</h4>
+                        <p class="text-[10px] text-slate-500">Gráfica de barras — conteo de publicaciones agrupadas por tema temático</p>
+                    </div>
+                    <span class="text-[9px] px-2 py-0.5 rounded bg-indigo-950 text-indigo-300 border border-indigo-800 font-mono">Chart.js • Barras</span>
+                </div>
+                <div class="relative" style="height: 280px;">
+                    <canvas id="chart-temas-barras"></canvas>
+                </div>
+            </div>
+
+            <!-- Dona de Polaridad (2/5) -->
+            <div class="lg:col-span-2 bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-xl">
+                <div class="flex items-center justify-between mb-3">
+                    <div>
+                        <h4 class="text-sm font-bold text-white">Distribución de Polaridad</h4>
+                        <p class="text-[10px] text-slate-500">Gráfica de dona — Positivo (>+0.1), Neutro, Negativo (&lt;-0.1)</p>
+                    </div>
+                    <span class="text-[9px] px-2 py-0.5 rounded bg-purple-950 text-purple-300 border border-purple-800 font-mono">Dona</span>
+                </div>
+                <div class="relative" style="height: 280px;">
+                    <canvas id="chart-polaridad-dona"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fila 2: Barras por Canal + Tendencia Temporal -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <!-- Barras por Canal -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-xl">
+                <div class="flex items-center justify-between mb-3">
+                    <div>
+                        <h4 class="text-sm font-bold text-white">Interacciones por Canal</h4>
+                        <p class="text-[10px] text-slate-500">Distribución de tráfico por red social / plataforma</p>
+                    </div>
+                    <span class="text-[9px] px-2 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-800 font-mono">Barras Horiz.</span>
+                </div>
+                <div class="relative" style="height: 260px;">
+                    <canvas id="chart-canales-barras"></canvas>
+                </div>
+            </div>
+
+            <!-- Tendencia Temporal (Línea) -->
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-xl">
+                <div class="flex items-center justify-between mb-3">
+                    <div>
+                        <h4 class="text-sm font-bold text-white">Tendencia Histórica</h4>
+                        <p class="text-[10px] text-slate-500">Evolución temporal de interacciones y sentimiento promedio</p>
+                    </div>
+                    <span class="text-[9px] px-2 py-0.5 rounded bg-cyan-950 text-cyan-300 border border-cyan-800 font-mono">Línea + Área</span>
+                </div>
+                <div class="relative" style="height: 260px;">
+                    <canvas id="chart-tendencia-temporal"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fila 3: MAPA DE CALOR (Canal × Tema) -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-xl">
+            <div class="flex items-center justify-between mb-4">
+                <div>
+                    <h4 class="text-sm font-bold text-white">Mapa de Calor: Canales × Temas</h4>
+                    <p class="text-[10px] text-slate-500">
+                        Intensidad normalizada: I<sub>norm</sub>(c,t) = (C<sub>c,t</sub> - C<sub>min</sub>) / (C<sub>max</sub> - C<sub>min</sub>)
+                    </p>
+                </div>
+                <span class="text-[9px] px-2 py-0.5 rounded bg-orange-950 text-orange-300 border border-orange-800 font-mono">Mapa de Calor</span>
+            </div>
+            <div id="heatmap-container" class="overflow-x-auto">
+                <!-- El mapa de calor se genera con JS desde los datos analíticos -->
+                <div class="text-slate-500 text-xs text-center py-8">Cargando mapa de calor...</div>
+            </div>
+            <div class="flex items-center justify-end gap-2 mt-3">
+                <span class="text-[9px] text-slate-500">Baja</span>
+                <div class="flex gap-0.5">
+                    <span class="w-5 h-3 rounded-sm bg-slate-800"></span>
+                    <span class="w-5 h-3 rounded-sm bg-indigo-900"></span>
+                    <span class="w-5 h-3 rounded-sm bg-indigo-700"></span>
+                    <span class="w-5 h-3 rounded-sm bg-indigo-500"></span>
+                    <span class="w-5 h-3 rounded-sm bg-cyan-400"></span>
+                    <span class="w-5 h-3 rounded-sm bg-emerald-400"></span>
+                </div>
+                <span class="text-[9px] text-slate-500">Alta</span>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- SECCIÓN B: VISUALIZACIONES HISTÓRICAS MEDIANTE REST          -->
+        <!-- ============================================================ -->
+
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-xl" id="seccion-historico">
+            <div class="p-5 border-b border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-indigo-950 text-indigo-300 border border-indigo-800">REST API</span>
+                        <h3 class="text-base font-bold text-white">Consulta Histórica de Interacciones</h3>
+                    </div>
+                    <p class="text-xs text-slate-400 mt-1">
+                        Datos consumidos desde la base de datos en la nube — sin valores estáticos ni simulados
+                    </p>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="text-[10px] text-slate-500 font-mono" id="db-info-badge">
+                        {{ analitica.db_info.tipo }}
+                    </span>
+                </div>
+            </div>
+
+            <!-- Monitor de Eventos WebSocket -->
+            <div class="p-4 bg-slate-950/70 border-b border-slate-800">
+                <div class="flex items-center justify-between mb-2">
+                    <div class="text-xs font-semibold uppercase tracking-wider text-slate-400 flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+                        <span>Flujo de Eventos en Directo</span>
+                    </div>
+                </div>
+                <div id="ws-events-feed" class="space-y-1.5 max-h-28 overflow-y-auto font-mono text-xs pr-1">
+                    <div class="text-slate-500 italic py-1 text-[11px]" id="ws-feed-placeholder">
+                        Esperando eventos de interacciones desde Postman / API REST...
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filtros -->
+            <div class="p-4 bg-slate-900/80 border-b border-slate-800 text-xs">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+                    <div>
+                        <label class="block text-slate-400 font-medium mb-1">Buscar texto</label>
+                        <input type="text" id="filtro-busqueda" placeholder="ej. bandas, juego..." class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-slate-200 placeholder-slate-500 focus:outline-none focus:border-indigo-500 text-xs">
+                    </div>
+                    <div>
+                        <label class="block text-slate-400 font-medium mb-1">Canal</label>
+                        <select id="filtro-canal" class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-slate-200 focus:outline-none focus:border-indigo-500 text-xs">
+                            <option value="">Todos</option>
+                            <option value="facebook">Facebook</option>
+                            <option value="instagram">Instagram</option>
+                            <option value="twitter/x">Twitter / X</option>
+                            <option value="telegram">Telegram</option>
+                            <option value="tiktok">TikTok</option>
+                            <option value="discord">Discord</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-slate-400 font-medium mb-1">Tema</label>
+                        <select id="filtro-tema" class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-slate-200 focus:outline-none focus:border-indigo-500 text-xs">
+                            <option value="">Todos</option>
+                            <option value="arte_comisiones">Arte y Comisiones</option>
+                            <option value="videojuegos">Videojuegos</option>
+                            <option value="musica">Música</option>
+                            <option value="eventos_convenciones">Eventos y Convenciones</option>
+                            <option value="fursuits">Fursuits</option>
+                            <option value="memes_humor">Memes/Humor</option>
+                            <option value="reglas_moderacion">Reglas y Moderación</option>
+                            <option value="seguridad_privacidad">Seguridad/Privacidad</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-slate-400 font-medium mb-1">Sentimiento</label>
+                        <select id="filtro-sentimiento" class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-slate-200 focus:outline-none focus:border-indigo-500 text-xs">
+                            <option value="">Cualquier</option>
+                            <option value="positivo">Positivo (> 0.2)</option>
+                            <option value="neutro">Neutro (-0.2 a 0.2)</option>
+                            <option value="negativo">Negativo (< -0.2)</option>
+                        </select>
+                    </div>
+                    <div class="flex items-end">
+                        <button onclick="cargarInteracciones(1)" class="w-full py-1.5 px-3 rounded-lg text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white transition-all shadow-sm">
+                            Aplicar Filtros
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabla de Interacciones -->
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs text-slate-300">
+                    <thead class="bg-slate-800/60 text-slate-400 uppercase font-semibold">
+                        <tr>
+                            <th class="py-3 px-4">ID</th>
+                            <th class="py-3 px-4">Usuario</th>
+                            <th class="py-3 px-4">Canal / Tipo</th>
+                            <th class="py-3 px-4">Tema</th>
+                            <th class="py-3 px-4">Texto</th>
+                            <th class="py-3 px-4 text-center">Sentimiento</th>
+                            <th class="py-3 px-4 text-center">Reacciones</th>
+                            <th class="py-3 px-4 text-right">Detalle</th>
+                        </tr>
+                    </thead>
+                    <tbody id="interacciones-tbody" class="divide-y divide-slate-800">
+                        <tr><td colspan="8" class="py-8 text-center text-slate-500">Cargando interacciones desde la API REST...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Paginación -->
+            <div class="p-4 bg-slate-900 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
+                <div id="paginacion-info">Mostrando página 1</div>
+                <div class="flex items-center gap-2">
+                    <button id="btn-prev-page" onclick="cambiarPagina(-1)" disabled class="px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 disabled:opacity-30 disabled:cursor-not-allowed">Anterior</button>
+                    <span id="paginacion-actual" class="px-2 font-mono text-white">1</span>
+                    <button id="btn-next-page" onclick="cambiarPagina(1)" disabled class="px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 disabled:opacity-30 disabled:cursor-not-allowed">Siguiente</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Consola REST + Verificador de Endpoints -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
+            <div class="flex items-center gap-3 mb-4">
+                <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                    </svg>
+                </div>
+                <div>
+                    <h3 class="text-base font-bold text-white">Consola de Verificación REST</h3>
+                    <p class="text-xs text-slate-400">Evidencia de peticiones HTTP, respuestas y cambios en el dashboard</p>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2 text-xs">
+                <button onclick="testRestEndpoint('/api/dashboard/analytics')" class="px-3 py-1.5 rounded-lg font-semibold bg-cyan-950 hover:bg-cyan-900 text-cyan-300 border border-cyan-800 transition-colors">
+                    GET /api/dashboard/analytics
+                </button>
+                <button onclick="testRestEndpoint('/api/dashboard/stats')" class="px-3 py-1.5 rounded-lg font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition-colors">
+                    GET /api/dashboard/stats
+                </button>
+                <button onclick="testRestEndpoint('/api/dashboard/definiciones-matematicas')" class="px-3 py-1.5 rounded-lg font-semibold bg-purple-950 hover:bg-purple-900 text-purple-300 border border-purple-800 transition-colors">
+                    GET Definiciones Matemáticas
+                </button>
+                <button onclick="testRestEndpoint('/api/interacciones?page=1&page_size=5')" class="px-3 py-1.5 rounded-lg font-semibold bg-emerald-950 hover:bg-emerald-900 text-emerald-300 border border-emerald-800 transition-colors">
+                    GET /api/interacciones
+                </button>
+                <button onclick="testRestEndpoint('/api/interacciones/historico/estadisticas')" class="px-3 py-1.5 rounded-lg font-semibold bg-indigo-950 hover:bg-indigo-900 text-indigo-300 border border-indigo-800 transition-colors">
+                    GET Estadísticas Históricas
+                </button>
+                <button onclick="testRestEndpoint('/api/auth/me')" class="px-3 py-1.5 rounded-lg font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition-colors">
+                    GET /api/auth/me
+                </button>
+            </div>
+
+            <div id="rest-output-box" class="mt-4 hidden">
+                <div class="text-xs font-mono text-slate-400 mb-1 flex items-center justify-between">
+                    <span id="rest-output-title">Respuesta HTTP:</span>
+                    <span id="rest-status-badge" class="px-2 py-0.5 rounded text-[10px] font-bold"></span>
+                </div>
+                <pre id="rest-output" class="p-4 rounded-xl bg-slate-950 border border-slate-800 font-mono text-xs text-emerald-300 overflow-x-auto max-h-56"></pre>
+            </div>
+        </div>
+
+        <!-- Definiciones Matemáticas Documentadas -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-xl">
+            <div class="flex items-center justify-between mb-4">
+                <div>
+                    <h4 class="text-sm font-bold text-white">Definiciones Matemáticas de los Indicadores</h4>
+                    <p class="text-[10px] text-slate-500">Documentación formal de las fórmulas empleadas en cada métrica del dashboard</p>
+                </div>
+                <button onclick="toggleDefiniciones()" class="text-[10px] px-2.5 py-1 rounded bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700 transition-colors" id="btn-toggle-defs">
+                    Mostrar
+                </button>
+            </div>
+            <div id="definiciones-container" class="hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                    {% for key, def in analitica.definiciones_matematicas.items() %}
+                    <div class="bg-slate-950 border border-slate-800 rounded-xl p-4">
+                        <div class="text-xs font-bold text-indigo-300 mb-1">{{ def.nombre }}</div>
+                        <div class="font-mono text-[10px] text-cyan-400 bg-slate-900 px-2 py-1 rounded mb-2 overflow-x-auto">{{ def.formula }}</div>
+                        <p class="text-[10px] text-slate-400 leading-relaxed">{{ def.descripcion[:150] }}...</p>
+                        <div class="mt-1.5 text-[9px] text-slate-600">Rango: {{ def.rango }} | {{ def.unidad }}</div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+
+        <!-- Info de la Base de Datos -->
+        <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-4 text-center">
+            <div class="text-[10px] text-slate-500 space-x-3">
+                <span>📊 Fuente: {{ analitica.db_info.fuente }}</span>
+                <span>•</span>
+                <span>🗄️ {{ analitica.db_info.tipo }}</span>
+                <span>•</span>
+                <span>👥 {{ analitica.db_info.total_usuarios_maestro }} usuarios</span>
+                <span>•</span>
+                <span>💬 {{ analitica.db_info.total_interacciones_maestro }} interacciones</span>
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<!-- Datos analíticos iniciales inyectados desde el servidor para Chart.js -->
+<script id="analytics-data" type="application/json">{{ analitica | tojson }}</script>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/dashboard.js"></script>
+<script>
+    async function handleLogout() {
+        if (!confirm('¿Desea cerrar su sesión actual?')) return;
+        try {
+            await fetch('/api/auth/logout', { method: 'POST', headers: { 'Content-Type': 'application/json' } });
+        } catch (e) { console.error(e); }
+        window.location.href = '/logout';
+    }
+
+    async function testRestEndpoint(url) {
+        const box = document.getElementById('rest-output-box');
+        const output = document.getElementById('rest-output');
+        const badge = document.getElementById('rest-status-badge');
+        const title = document.getElementById('rest-output-title');
+
+        box.classList.remove('hidden');
+        output.textContent = 'Enviando petición con credenciales de sesión...';
+        title.textContent = `GET ${url}`;
+
+        try {
+            const resp = await fetch(url);
+            const data = await resp.json();
+            badge.textContent = `${resp.status} ${resp.statusText}`;
+            if (resp.ok) {
+                badge.className = 'px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-950 text-emerald-400 border border-emerald-800';
+                output.className = 'p-4 rounded-xl bg-slate-950 border border-slate-800 font-mono text-xs text-emerald-300 overflow-x-auto max-h-56';
+            } else {
+                badge.className = 'px-2 py-0.5 rounded text-[10px] font-bold bg-red-950 text-red-400 border border-red-800';
+                output.className = 'p-4 rounded-xl bg-slate-950 border border-slate-800 font-mono text-xs text-red-300 overflow-x-auto max-h-56';
+            }
+            output.textContent = JSON.stringify(data, null, 2);
+        } catch (err) {
+            badge.textContent = 'Error de red';
+            badge.className = 'px-2 py-0.5 rounded text-[10px] font-bold bg-red-950 text-red-400 border border-red-800';
+            output.textContent = err.toString();
+        }
+    }
+
+    function toggleDefiniciones() {
+        const el = document.getElementById('definiciones-container');
+        const btn = document.getElementById('btn-toggle-defs');
+        el.classList.toggle('hidden');
+        btn.textContent = el.classList.contains('hidden') ? 'Mostrar' : 'Ocultar';
+    }
+</script>
+{% endblock %}

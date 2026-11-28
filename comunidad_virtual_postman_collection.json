@@ -1,0 +1,307 @@
+{
+  "info": {
+    "name": "Comunidad Virtual - API REST & WebSockets",
+    "_postman_id": "comunidad-virtual-api-collection",
+    "description": "Colección completa de solicitudes para la demostración de la API REST y prueba de comunicación en tiempo real con WebSockets.\n\nFlujo sugerido de demostración:\n1. Ejecutar '1. Iniciar Sesión (Login)' para generar el Bearer Token automáticamente.\n2. Abrir el dashboard en el navegador (http://localhost:8000/dashboard).\n3. Ejecutar '3. Crear Interacción (POST 201)' y observar cómo aparece al instante en el dashboard sin recargar.\n4. Ejecutar '4. Actualizar Interacción Completa (PUT 200)' o '5. Actualización Parcial (PATCH 200)'.\n5. Ejecutar '6. Agregar Reacciones (POST 200)'.\n6. Ejecutar '7. Eliminar Interacción (DELETE 200)'.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8000",
+      "type": "string"
+    },
+    {
+      "key": "accessToken",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "interaccionId",
+      "value": "I0001825",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Autenticación",
+      "item": [
+        {
+          "name": "1. Iniciar Sesión (Login)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "var jsonData = pm.response.json();",
+                  "if (pm.response.code === 200 && jsonData.access_token) {",
+                  "    pm.collectionVariables.set('accessToken', jsonData.access_token);",
+                  "    console.log('Token JWT almacenado exitosamente en accessToken');",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username_or_email\": \"admin\",\n  \"password\": \"AdminSecurePass2026!\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/auth/login",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "auth", "login"]
+            },
+            "description": "Autentica al usuario en la base de datos y guarda el token JWT automáticamente en la variable de colección 'accessToken'."
+          }
+        },
+        {
+          "name": "2. Perfil Usuario Actual (/me)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{accessToken}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/auth/me",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "auth", "me"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Interacciones (Demostración WebSocket en Vivo)",
+      "item": [
+        {
+          "name": "3. Crear Interacción (POST 201) [Dispara WebSocket]",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "var jsonData = pm.response.json();",
+                  "if (pm.response.code === 201 && jsonData.id_interaccion) {",
+                  "    pm.collectionVariables.set('interaccionId', jsonData.id_interaccion);",
+                  "    console.log('ID de nueva interacción guardado: ' + jsonData.id_interaccion);",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{accessToken}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_usuario\": \"U000001\",\n  \"texto\": \"¡Hola comunidad! Mensaje enviado desde Postman para demostración en tiempo real vía WebSockets.\",\n  \"canal\": \"telegram\",\n  \"tema\": \"videojuegos\",\n  \"tipo\": \"mensaje\",\n  \"sentimiento\": 0.85,\n  \"idioma\": \"es\",\n  \"dispositivo\": \"Escritorio\",\n  \"reacciones_recibidas\": 5,\n  \"etiquetas\": \"postman|demostracion|websockets\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/interacciones",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "interacciones"]
+            },
+            "description": "Crea una nueva interacción en la base de datos y emite el evento 'interaccion_creada' por WebSocket a todos los navegadores conectados."
+          }
+        },
+        {
+          "name": "4. Actualizar Interacción Completa (PUT 200) [Dispara WebSocket]",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{accessToken}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_usuario\": \"U000001\",\n  \"texto\": \"Interacción modificada completamente mediante PUT desde Postman.\",\n  \"canal\": \"discord\",\n  \"tema\": \"eventos_convenciones\",\n  \"tipo\": \"mensaje\",\n  \"sentimiento\": 0.95,\n  \"idioma\": \"es\",\n  \"dispositivo\": \"Escritorio\",\n  \"reacciones_recibidas\": 20,\n  \"etiquetas\": \"postman|actualizado|put\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/interacciones/{{interaccionId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "interacciones", "{{interaccionId}}"]
+            },
+            "description": "Reemplaza completamente la interacción y difunde el evento 'interaccion_actualizada' por WebSocket."
+          }
+        },
+        {
+          "name": "5. Actualizar Interacción Parcial (PATCH 200) [Dispara WebSocket]",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{accessToken}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"texto\": \"Texto actualizado parcialmente vía PATCH desde Postman.\",\n  \"sentimiento\": -0.45,\n  \"tema\": \"reglas_moderacion\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/interacciones/{{interaccionId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "interacciones", "{{interaccionId}}"]
+            },
+            "description": "Modifica únicamente los campos enviados y difunde 'interaccion_actualizada' por WebSocket."
+          }
+        },
+        {
+          "name": "6. Agregar Reacciones (POST 200) [Dispara WebSocket]",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{accessToken}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"cantidad\": 10\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/interacciones/{{interaccionId}}/reacciones",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "interacciones", "{{interaccionId}}", "reacciones"]
+            },
+            "description": "Incrementa el contador de reacciones recibidas y notifica en vivo a la interfaz."
+          }
+        },
+        {
+          "name": "7. Eliminar Interacción (DELETE 200) [Dispara WebSocket]",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{accessToken}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/interacciones/{{interaccionId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "interacciones", "{{interaccionId}}"]
+            },
+            "description": "Remueve la interacción permanentemente de la base de datos y difunde 'interaccion_eliminada' por WebSocket para retirarla del dashboard."
+          }
+        }
+      ]
+    },
+    {
+      "name": "Consultas Históricas y Analítica",
+      "item": [
+        {
+          "name": "8. Listar Interacciones Históricas (Paginado)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{accessToken}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/interacciones?page=1&page_size=10&ordenar_por=timestamp&direccion=desc",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "interacciones"],
+              "query": [
+                { "key": "page", "value": "1" },
+                { "key": "page_size", "value": "10" },
+                { "key": "ordenar_por", "value": "timestamp" },
+                { "key": "direccion", "value": "desc" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "9. Estadísticas Históricas y Temas de Mayor Interés",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{accessToken}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/interacciones/historico/estadisticas",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "interacciones", "historico", "estadisticas"]
+            }
+          }
+        },
+        {
+          "name": "10. Consultar Detalle de Interacción",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{accessToken}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/interacciones/{{interaccionId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "interacciones", "{{interaccionId}}"]
+            }
+          }
+        },
+        {
+          "name": "11. Historial de Interacciones por Usuario",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{accessToken}}"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/usuarios/U000001/interacciones",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "usuarios", "U000001", "interacciones"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

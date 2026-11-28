@@ -1,0 +1,84 @@
+/* Estilos personalizados adicionales */
+@layer utilities {
+    .transition-all {
+        transition-property: all;
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+        transition-duration: 150ms;
+    }
+}
+
+/* Scrollbar estilizada */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+}
+
+/* Animaciones para actualizaciones en tiempo real */
+@keyframes highlightCell {
+    0% { transform: scale(1); filter: brightness(1); }
+    50% { transform: scale(1.08); filter: brightness(1.7); box-shadow: 0 0 15px rgba(34, 211, 238, 0.7); z-index: 10; }
+    100% { transform: scale(1); filter: brightness(1); }
+}
+
+.animate-cell-pulse {
+    animation: highlightCell 1.2s ease-in-out;
+}
+
+@keyframes metricFlash {
+    0% { color: #22d3ee; transform: scale(1.12); }
+    100% { transform: scale(1); }
+}
+
+.animate-metric-flash {
+    animation: metricFlash 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* Tooltip personalizado para celdas del Mapa de Calor */
+.heatmap-cell {
+    position: relative;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.heatmap-cell:hover {
+    transform: translateY(-2px) scale(1.04);
+    z-index: 20;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* KPI cards hover effect */
+.kpi-card {
+    transition: all 0.2s ease;
+}
+
+.kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* Chart containers responsive */
+canvas {
+    max-width: 100%;
+}
+

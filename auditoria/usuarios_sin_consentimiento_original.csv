@@ -1,0 +1,172 @@
+id_usuario,alias,fecha_ingreso,pais,estado,ciudad,latitud,longitud,zona_horaria,rango_edad,especie_fursona,interes_principal,plataforma_principal,es_artista,mensajes_30d,reacciones_30d,eventos_asistidos,comisiones_compradas,sentimiento_promedio,ultima_actividad,estatus,consentimiento_datos
+U000004,AshCh'a30,2026-04-06,méxico,nuevo león,monterrey,,,america/monterrey,25-31,gato,arte digital,twitter/x,,19,75,0,5,-0.022,2026-10-28,activo,False
+U000011,SolZac68,2026-01-18,méxico,puebla,puebla,,,america/mexico_city,18-24,dragón,convenciones,instagram,,10,33,2,0,0.566,2026-10-27,activo,False
+U000017,ZorriDash8,2025-06-22,méxico,puebla,puebla,,,america/mexico_city,32-38,perro,arte digital,facebook,,0,0,0,0,-0.01,2025-11-06,inactivo,False
+U000018,ÁmbarFang25,2023-02-10,méxico,nuevo león,monterrey,,,america/monterrey,18-24,conejo,cómics,telegram,,4,5,0,0,0.144,2026-10-27,activo,False
+U000023,FlareSpark28,2023-02-02,méxico,nuevo león,monterrey,,,america/monterrey,18-24,zorro,escritura/historias,facebook,,1,2,1,0,0.692,2026-09-25,en_riesgo,False
+U000032,RunePelaje59,2026-04-15,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,conejo,escritura/historias,instagram,,9,33,0,0,0.424,2026-11-07,activo,False
+U000036,LoboClaw40,2026-09-10,argentina,buenos aires,buenos aires,,,america/argentina/buenos_aires,25-31,dragón,arte tradicional,facebook,,4,7,0,0,1.0,2026-11-08,activo,False
+U000042,MikaFang77,2025-07-19,méxico,jalisco,guadalajara,,,america/mexico_city,18-24,híbrido/otro,música,instagram,,2,6,0,0,0.079,2026-10-07,en_riesgo,False
+U000046,ZorriWolf77,2024-11-06,méxico,querétaro,querétaro,,,america/mexico_city,25-31,perro,videojuegos,discord,,0,0,0,0,0.895,2025-10-23,inactivo,False
+U000049,ÁmbarDash77,2023-03-28,méxico,quintana roo,cancún,,,america/cancun,18-24,híbrido/otro,arte digital,facebook,,0,0,0,0,0.698,2026-03-07,inactivo,False
+U000059,BrunoTail34,2026-09-23,méxico,yucatán,mérida,,,america/merida,32-38,lobo,convenciones,discord,,2,7,0,0,0.613,2026-09-26,en_riesgo,False
+U000065,BrumaInk16,2025-09-03,méxico,yucatán,mérida,,,america/merida,18-24,híbrido/otro,videojuegos,tiktok,,0,0,0,0,0.798,2026-06-12,inactivo,False
+U000070,ÁmbarTail66,2024-06-03,méxico,yucatán,mérida,,,america/merida,18-24,perro,cómics,telegram,,0,0,0,0,0.662,2026-09-09,inactivo,False
+U000071,LunaPelaje51,2026-09-24,argentina,buenos aires,buenos aires,,,america/argentina/buenos_aires,18-24,gato,arte tradicional,discord,,2,4,0,1,0.104,2026-09-24,en_riesgo,False
+U000073,ZorriFang18,2024-05-07,méxico,cdmx,ciudad de méxico,,,america/mexico_city,25-31,conejo,videojuegos,facebook,,1,2,0,0,-0.013,2026-10-15,en_riesgo,False
+U000075,PixelClaw13,2025-08-08,méxico,yucatán,mérida,,,america/merida,32-38,zorro,videojuegos,telegram,,1,1,1,0,0.121,2026-10-25,en_riesgo,False
+U000080,NubeCh'a40,2023-08-18,méxico,guanajuato,león,,,america/mexico_city,18-24,zorro,música,facebook,,8,14,0,0,0.72,2026-11-03,activo,False
+U000088,KuroFang48,2025-04-11,colombia,cundinamarca,bogotá,,,america/bogota,18-24,zorro,cosplay,instagram,,0,0,2,1,0.579,2026-03-13,inactivo,False
+U000090,FlareDash92,2026-06-22,méxico,yucatán,mérida,,,america/merida,18-24,lobo,fursuit,instagram,,0,0,1,5,-0.166,2026-06-22,inactivo,False
+U000112,NeoMaya61,2022-05-08,méxico,querétaro,querétaro,,,america/mexico_city,18-24,zorro,arte digital,facebook,,13,29,0,2,0.022,2026-10-28,activo,False
+U000126,RexPaw24,2026-08-29,méxico,yucatán,mérida,,,america/merida,25-31,dragón,arte digital,facebook,,0,0,0,0,0.087,2026-08-29,inactivo,False
+U000137,LoboCh'a74,2025-02-25,méxico,baja california,tijuana,,,america/tijuana,18-24,perro,música,tiktok,,4,13,0,0,0.571,2026-11-08,activo,False
+U000139,SolDash74,2024-05-08,méxico,cdmx,ciudad de méxico,,,america/mexico_city,39+,gato,streaming/contenido,tiktok,,7,11,0,0,0.801,2026-10-30,activo,False
+U000140,MikaSpark31,2023-10-16,colombia,cundinamarca,bogotá,,,america/bogota,18-24,híbrido/otro,cómics,tiktok,,0,0,0,0,0.345,2026-08-18,inactivo,False
+U000151,CobreFox10,2025-11-03,españa,comunidad de madrid,madrid,,,europe/madrid,18-24,perro,arte digital,telegram,,6,21,0,3,0.057,2026-10-15,en_riesgo,False
+U000154,NeoInk8,2025-09-22,méxico,quintana roo,cancún,,,america/cancun,18-24,híbrido/otro,streaming/contenido,telegram,,9,35,2,0,0.414,2026-10-07,en_riesgo,False
+U000160,TalaDash34,2024-11-09,méxico,tabasco,villahermosa,,,america/mexico_city,18-24,zorro,escritura/historias,tiktok,,10,16,0,0,0.303,2026-11-05,activo,False
+U000183,NeoClaw70,2023-12-05,méxico,quintana roo,cancún,,,america/cancun,18-24,husky,música,facebook,,1,3,0,1,-0.486,2026-09-27,en_riesgo,False
+U000188,YukiWolf36,2026-07-17,méxico,jalisco,guadalajara,,,america/mexico_city,18-24,zorro,videojuegos,discord,,0,0,0,0,0.479,2026-07-17,inactivo,False
+U000194,LunaByte4,2026-05-26,méxico,campeche,campeche,,,america/merida,18-24,lobo,arte tradicional,instagram,,8,20,1,2,0.772,2026-11-01,activo,False
+U000196,YukiInk15,2024-12-07,méxico,jalisco,guadalajara,,,america/mexico_city,32-38,lobo,streaming/contenido,discord,,10,22,0,0,0.172,2026-11-06,activo,False
+U000197,OnixDash57,2023-03-12,méxico,yucatán,mérida,,,america/merida,25-31,gato,cómics,facebook,,8,14,1,0,0.156,2026-11-02,activo,False
+U000203,AshKin66,2023-08-21,méxico,veracruz,veracruz,,,america/mexico_city,18-24,zorro,arte digital,tiktok,,1,1,0,2,0.273,2026-10-12,en_riesgo,False
+U000205,LoboInk7,2022-03-24,argentina,buenos aires,buenos aires,,,america/argentina/buenos_aires,18-24,lobo,música,telegram,,2,5,0,0,0.292,2026-10-08,en_riesgo,False
+U000207,CobreMaya34,2022-07-23,méxico,jalisco,guadalajara,,,america/mexico_city,18-24,coyote,videojuegos,facebook,,3,8,3,0,1.0,2026-11-03,activo,False
+U000209,ZetaCh'a94,2026-05-02,méxico,tabasco,villahermosa,,,america/mexico_city,18-24,tigre,arte tradicional,telegram,,3,6,0,0,0.41,2026-09-21,en_riesgo,False
+U000211,LunaClaw53,2025-07-28,méxico,tabasco,villahermosa,,,america/mexico_city,39+,lobo,streaming/contenido,telegram,,12,24,0,1,-0.234,2026-10-06,en_riesgo,False
+U000217,FlarePaw84,2023-07-09,méxico,tabasco,villahermosa,,,america/mexico_city,32-38,ave,videojuegos,telegram,,0,0,0,0,0.229,2026-09-19,en_riesgo,False
+U000218,BrumaCh'a91,2026-09-22,méxico,querétaro,querétaro,,,america/mexico_city,25-31,tigre,escritura/historias,facebook,,2,6,1,0,0.207,2026-10-23,en_riesgo,False
+U000221,NovaFang5,2025-12-08,méxico,tabasco,villahermosa,,,america/mexico_city,18-24,lobo,cómics,instagram,,0,0,0,0,0.738,2026-10-15,en_riesgo,False
+U000228,SolMaya3,2025-12-26,méxico,baja california,tijuana,,,america/tijuana,25-31,dragón,arte digital,twitter/x,,5,6,0,0,1.0,2026-09-25,en_riesgo,False
+U000232,LunaTail58,2022-07-19,méxico,guanajuato,león,,,america/mexico_city,32-38,lobo,videojuegos,discord,,0,0,0,0,0.031,2026-01-16,inactivo,False
+U000242,LunaWolf93,2025-07-18,méxico,jalisco,guadalajara,,,america/mexico_city,18-24,perro,arte tradicional,facebook,,2,5,1,2,0.714,2026-09-13,en_riesgo,False
+U000244,MikaZac45,2022-12-04,chile,región metropolitana,santiago,,,america/santiago,18-24,lobo,convenciones,twitter/x,,21,73,0,0,0.686,2026-11-06,activo,False
+U000245,NeoMaya35,2024-04-14,méxico,nuevo león,monterrey,,,america/monterrey,39+,perro,convenciones,tiktok,,8,9,0,0,0.302,2026-11-01,activo,False
+U000254,NeoKin26,2022-04-20,méxico,jalisco,guadalajara,,,america/mexico_city,25-31,perro,fursuit,tiktok,,5,12,3,0,0.883,2026-10-31,activo,False
+U000260,BrunoArt65,2024-12-22,argentina,buenos aires,buenos aires,,,america/argentina/buenos_aires,25-31,husky,cómics,telegram,,3,8,0,0,0.187,2026-11-08,activo,False
+U000283,MikaByte22,2026-06-06,méxico,yucatán,mérida,,,america/merida,39+,husky,videojuegos,discord,,16,35,0,1,0.097,2026-11-09,activo,False
+U000287,LunaCh'a14,2022-08-19,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,reptil,arte digital,twitter/x,,9,20,2,2,0.235,2026-10-31,activo,False
+U000289,AshPaw19,2023-11-26,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,perro,convenciones,twitter/x,,0,0,0,0,0.299,2026-01-05,inactivo,False
+U000292,KuroPelaje69,2024-04-28,chile,región metropolitana,santiago,,,america/santiago,18-24,zorro,arte digital,telegram,,31,43,0,0,0.345,2026-10-15,en_riesgo,False
+U000310,NovaDash65,2025-11-23,argentina,buenos aires,buenos aires,,,america/argentina/buenos_aires,18-24,gato,convenciones,tiktok,,15,47,2,0,-0.026,2026-10-28,activo,False
+U000320,MikaCh'a78,2026-02-23,méxico,yucatán,mérida,,,america/merida,18-24,reptil,arte digital,instagram,,3,5,0,2,-0.268,2026-10-26,activo,False
+U000325,BrumaFang99,2026-08-10,méxico,querétaro,querétaro,,,america/mexico_city,18-24,gato,streaming/contenido,telegram,,2,6,0,0,0.981,2026-10-25,en_riesgo,False
+U000332,ÁmbarPelaje34,2022-01-01,méxico,yucatán,mérida,,,america/merida,32-38,gato,convenciones,telegram,,3,8,4,0,0.602,2026-11-04,activo,False
+U000355,KuroFox35,2026-02-14,méxico,querétaro,querétaro,,,america/mexico_city,25-31,conejo,streaming/contenido,telegram,,0,0,0,0,0.03,2026-09-01,inactivo,False
+U000356,BrumaFang22,2022-07-21,méxico,nuevo león,monterrey,,,america/monterrey,25-31,gato,cómics,telegram,,9,17,0,0,0.071,2026-10-30,activo,False
+U000360,PixelClaw88,2025-08-22,méxico,jalisco,guadalajara,,,america/mexico_city,25-31,husky,música,tiktok,,4,12,0,0,0.646,2026-11-09,activo,False
+U000369,KuroCh'a8,2023-07-14,méxico,baja california,tijuana,,,america/tijuana,18-24,tigre,cómics,telegram,,0,0,0,0,0.284,2026-07-04,inactivo,False
+U000371,OnixHowl69,2023-02-11,méxico,yucatán,mérida,,,america/merida,18-24,lobo,arte digital,tiktok,,2,6,1,1,-0.687,2026-10-26,activo,False
+U000372,CobreArt30,2023-04-22,méxico,yucatán,mérida,,,america/merida,18-24,zorro,fursuit,telegram,,9,32,1,5,0.573,2026-11-08,activo,False
+U000374,ÁmbarKin3,2022-12-17,chile,región metropolitana,santiago,,,america/santiago,18-24,ave,videojuegos,telegram,,0,0,0,0,0.427,2026-09-01,inactivo,False
+U000377,TalaCh'a73,2023-08-12,argentina,buenos aires,buenos aires,,,america/argentina/buenos_aires,18-24,lobo,escritura/historias,instagram,,3,7,0,0,0.196,2026-09-30,en_riesgo,False
+U000379,TalaCh'a19,2024-11-14,méxico,puebla,puebla,,,america/mexico_city,39+,zorro,arte digital,telegram,,0,0,0,5,-0.268,2025-11-01,inactivo,False
+U000381,KuroSpark32,2024-11-01,méxico,yucatán,mérida,,,america/merida,25-31,zorro,arte tradicional,twitter/x,,9,31,0,3,0.782,2026-10-27,activo,False
+U000392,RuneHowl14,2024-03-08,méxico,querétaro,querétaro,,,america/mexico_city,39+,perro,streaming/contenido,telegram,,2,6,0,0,-0.245,2026-11-05,activo,False
+U000393,YukiDash47,2023-06-18,méxico,veracruz,veracruz,,,america/mexico_city,18-24,dragón,arte digital,facebook,,0,0,0,0,0.026,2026-08-11,inactivo,False
+U000394,NeoTail75,2025-08-23,méxico,yucatán,mérida,,,america/merida,18-24,zorro,arte tradicional,tiktok,,4,8,0,5,-0.227,2026-10-14,en_riesgo,False
+U000396,SolMoon14,2026-05-13,méxico,yucatán,mérida,,,america/merida,32-38,ave,streaming/contenido,discord,,6,18,5,0,0.769,2026-10-18,en_riesgo,False
+U000398,NovaMaya6,2026-08-26,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,gato,convenciones,discord,,0,0,0,0,0.013,2026-10-06,en_riesgo,False
+U000404,ÁmbarArt67,2024-10-25,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,lobo,convenciones,tiktok,,0,0,3,0,0.23,2026-08-25,inactivo,False
+U000410,SombraByte34,2024-11-04,méxico,campeche,campeche,,,america/merida,18-24,gato,convenciones,instagram,,30,47,2,0,-0.319,2026-11-02,activo,False
+U000413,BrunoSpark24,2023-09-28,colombia,cundinamarca,bogotá,,,america/bogota,18-24,lobo,fursuit,facebook,,4,11,1,0,0.19,2026-09-25,en_riesgo,False
+U000414,NeoTail53,2024-12-08,méxico,querétaro,querétaro,,,america/mexico_city,18-24,híbrido/otro,streaming/contenido,discord,,3,8,0,0,0.059,2026-11-05,activo,False
+U000417,FlareArt38,2024-06-29,méxico,baja california,tijuana,,,america/tijuana,25-31,zorro,convenciones,facebook,,1,2,0,0,-0.045,2026-09-30,en_riesgo,False
+U000427,OnixPelaje27,2025-07-20,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,híbrido/otro,escritura/historias,telegram,,0,0,0,0,0.242,2026-10-09,en_riesgo,False
+U000434,BrunoArt44,2026-02-26,méxico,oaxaca,oaxaca,,,america/mexico_city,25-31,coyote,streaming/contenido,facebook,,2,7,5,0,0.089,2026-10-25,en_riesgo,False
+U000446,RuneFang27,2024-08-03,méxico,tabasco,villahermosa,,,america/mexico_city,32-38,perro,streaming/contenido,twitter/x,,3,8,0,0,0.228,2026-10-05,en_riesgo,False
+U000463,PixelPaw54,2022-05-23,estados unidos,california,los ángeles,,,america/los_angeles,18-24,husky,música,instagram,,1,2,1,0,0.583,2026-09-19,en_riesgo,False
+U000465,LoboClaw12,2026-09-24,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,husky,fursuit,telegram,,8,15,0,1,0.216,2026-11-06,activo,False
+U000482,BrunoDash93,2023-11-23,españa,comunidad de madrid,madrid,,,europe/madrid,18-24,zorro,videojuegos,instagram,,0,0,0,1,0.593,2025-12-25,inactivo,False
+U000492,LoboTail49,2025-11-21,méxico,querétaro,querétaro,,,america/mexico_city,18-24,zorro,escritura/historias,instagram,,0,0,3,1,0.391,2026-03-10,inactivo,False
+U000504,TalaPelaje66,2025-03-12,méxico,cdmx,ciudad de méxico,,,america/mexico_city,25-31,lobo,escritura/historias,discord,,6,9,0,0,0.128,2026-10-21,en_riesgo,False
+U000512,AshClaw23,2024-04-18,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,perro,arte digital,instagram,,0,0,0,0,0.562,2026-06-07,inactivo,False
+U000515,FlareWolf36,2024-09-18,méxico,nuevo león,monterrey,,,america/monterrey,18-24,gato,convenciones,facebook,,3,8,0,0,0.311,2026-11-04,activo,False
+U000530,KuroCh'a56,2022-12-16,estados unidos,texas,houston,,,america/chicago,18-24,lobo,videojuegos,discord,,3,11,0,0,0.813,2026-10-25,en_riesgo,False
+U000535,CobreTail28,2024-05-31,colombia,cundinamarca,bogotá,,,america/bogota,18-24,zorro,música,telegram,,17,49,0,0,0.12,2026-10-30,activo,False
+U000540,OnixMoon38,2025-09-15,méxico,quintana roo,cancún,,,america/cancun,25-31,gato,arte digital,tiktok,,4,10,0,5,-0.096,2026-10-19,en_riesgo,False
+U000542,NeoArt36,2023-10-12,méxico,jalisco,guadalajara,,,america/mexico_city,18-24,husky,arte tradicional,telegram,,0,0,0,1,0.409,2026-04-02,inactivo,False
+U000548,CobreDash91,2025-07-09,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,híbrido/otro,arte digital,telegram,,2,2,0,5,0.711,2026-10-09,en_riesgo,False
+U000575,AshSpark45,2022-02-20,méxico,jalisco,guadalajara,,,america/mexico_city,18-24,coyote,cosplay,instagram,,16,36,1,1,1.0,2026-11-04,activo,False
+U000577,NeoPelaje71,2026-08-18,méxico,yucatán,mérida,,,america/merida,25-31,conejo,videojuegos,instagram,,3,9,0,0,-0.168,2026-11-04,activo,False
+U000578,CobreSpark48,2025-09-09,méxico,quintana roo,cancún,,,america/cancun,18-24,conejo,arte digital,instagram,,0,0,0,0,0.972,2025-11-06,inactivo,False
+U000586,RuneMaya46,2026-03-31,méxico,guanajuato,león,,,america/mexico_city,18-24,coyote,arte digital,discord,,0,0,0,0,0.313,2026-03-31,inactivo,False
+U000587,AshFang98,2023-11-10,méxico,yucatán,mérida,,,america/merida,18-24,gato,música,instagram,,2,7,1,0,0.411,2026-10-24,en_riesgo,False
+U000590,LunaClaw75,2023-12-06,méxico,cdmx,ciudad de méxico,,,america/mexico_city,25-31,perro,cómics,instagram,,0,0,7,0,0.588,2026-02-17,inactivo,False
+U000592,ZorriMaya22,2025-06-28,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,reptil,fursuit,telegram,,4,15,0,5,-0.252,2026-10-31,activo,False
+U000608,RuneMaya9,2024-10-01,méxico,oaxaca,oaxaca,,,america/mexico_city,39+,coyote,videojuegos,telegram,,0,0,0,0,-0.092,2025-11-29,inactivo,False
+U000610,SombraPaw44,2026-09-06,méxico,baja california,tijuana,,,america/tijuana,18-24,reptil,arte digital,telegram,,4,13,0,0,0.388,2026-10-25,en_riesgo,False
+U000612,ZetaWolf98,2025-12-12,méxico,baja california,tijuana,,,america/tijuana,32-38,zorro,música,telegram,,0,0,0,0,0.614,2026-08-30,inactivo,False
+U000613,RuneSpark12,2025-06-10,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,dragón,arte digital,tiktok,,0,0,0,3,0.285,2026-09-06,inactivo,False
+U000620,SolDash77,2025-04-24,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,gato,arte digital,telegram,,2,2,0,1,0.615,2026-10-11,en_riesgo,False
+U000623,CobrePaw32,2026-09-22,méxico,baja california,tijuana,,,america/tijuana,25-31,tigre,cosplay,twitter/x,,0,0,0,0,0.077,2026-09-22,en_riesgo,False
+U000636,OnixZac7,2025-04-05,españa,comunidad de madrid,madrid,,,europe/madrid,18-24,dragón,arte tradicional,facebook,,18,30,0,5,-0.168,2026-11-07,activo,False
+U000648,SolDash73,2026-10-29,méxico,baja california,tijuana,,,america/tijuana,25-31,coyote,cómics,discord,,7,20,0,0,0.065,2026-10-29,activo,False
+U000657,PixelInk53,2025-09-06,méxico,querétaro,querétaro,,,america/mexico_city,18-24,perro,escritura/historias,instagram,,2,7,0,0,0.441,2026-10-23,en_riesgo,False
+U000662,NovaCh'a34,2026-10-07,méxico,querétaro,querétaro,,,america/mexico_city,18-24,dragón,fursuit,facebook,,10,28,1,3,0.343,2026-11-06,activo,False
+U000668,SombraTail52,2025-08-21,méxico,quintana roo,cancún,,,america/cancun,18-24,zorro,convenciones,discord,,2,3,0,0,0.533,2026-10-31,activo,False
+U000672,MikaZac59,2024-04-08,argentina,buenos aires,buenos aires,,,america/argentina/buenos_aires,18-24,lobo,videojuegos,facebook,,6,14,0,0,-0.221,2026-10-29,activo,False
+U000675,FlarePaw14,2024-12-11,perú,lima,lima,,,america/lima,18-24,zorro,videojuegos,twitter/x,,13,30,3,0,0.4,2026-11-02,activo,False
+U000681,ZetaCh'a65,2022-09-26,argentina,buenos aires,buenos aires,,,america/argentina/buenos_aires,39+,gato,videojuegos,tiktok,,2,3,0,0,0.658,2026-10-24,en_riesgo,False
+U000682,RexZac20,2024-11-20,méxico,cdmx,ciudad de méxico,,,america/mexico_city,25-31,tigre,escritura/historias,twitter/x,,1,1,3,0,0.237,2026-10-14,en_riesgo,False
+U000683,NeoClaw47,2025-01-22,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,coyote,arte tradicional,telegram,,0,0,0,0,0.331,2026-05-15,inactivo,False
+U000691,RuneArt29,2023-01-13,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,perro,escritura/historias,instagram,,2,2,5,0,-0.224,2026-09-26,en_riesgo,False
+U000693,TalaHowl29,2026-07-26,méxico,yucatán,mérida,,,america/merida,18-24,perro,cosplay,instagram,,1,1,4,0,0.455,2026-10-16,en_riesgo,False
+U000696,ZetaDash16,2022-01-23,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,gato,convenciones,telegram,,0,0,2,0,-0.071,2025-12-07,inactivo,False
+U000707,LunaFang33,2024-07-28,méxico,yucatán,mérida,,,america/merida,18-24,coyote,escritura/historias,twitter/x,,0,0,1,0,-0.456,2025-10-13,inactivo,False
+U000712,NovaInk9,2026-05-25,argentina,buenos aires,buenos aires,,,america/argentina/buenos_aires,32-38,perro,cosplay,facebook,,8,19,0,0,0.08,2026-11-06,activo,False
+U000716,RexWolf98,2024-07-24,argentina,buenos aires,buenos aires,,,america/argentina/buenos_aires,25-31,dragón,cómics,twitter/x,,14,24,1,0,0.091,2026-11-01,activo,False
+U000718,TalaSpark44,2023-04-16,colombia,cundinamarca,bogotá,,,america/bogota,18-24,híbrido/otro,convenciones,tiktok,,6,17,1,0,0.215,2026-10-26,activo,False
+U000720,ZetaPelaje3,2025-07-27,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,gato,música,facebook,,0,0,0,0,0.406,2026-07-31,inactivo,False
+U000729,KuroSpark71,2024-02-22,méxico,guanajuato,león,,,america/mexico_city,18-24,perro,cómics,instagram,,0,0,0,0,0.692,2026-02-17,inactivo,False
+U000730,KibaSpark32,2022-12-02,méxico,puebla,puebla,,,america/mexico_city,25-31,conejo,cosplay,discord,,0,0,1,0,0.345,2025-12-25,inactivo,False
+U000731,FlareMoon5,2023-08-08,méxico,nuevo león,monterrey,,,america/monterrey,25-31,coyote,convenciones,telegram,,0,0,1,0,0.362,2026-03-20,inactivo,False
+U000734,RexKin25,2026-02-15,estados unidos,texas,houston,,,america/chicago,18-24,reptil,arte digital,telegram,,13,50,4,3,0.185,2026-11-08,activo,False
+U000740,KuroMaya62,2022-08-13,méxico,campeche,campeche,,,america/merida,25-31,coyote,música,instagram,,1,1,0,0,-0.096,2026-09-20,en_riesgo,False
+U000749,KibaDash21,2024-12-12,méxico,nuevo león,monterrey,,,america/monterrey,25-31,zorro,cómics,telegram,,18,26,3,0,-0.064,2026-10-26,activo,False
+U000751,KibaMaya87,2023-12-12,méxico,yucatán,mérida,,,america/merida,18-24,zorro,arte tradicional,twitter/x,,0,0,2,2,0.413,2026-04-11,inactivo,False
+U000765,AshInk84,2023-03-16,méxico,querétaro,querétaro,,,america/mexico_city,18-24,perro,streaming/contenido,tiktok,,1,1,0,0,0.535,2026-10-01,en_riesgo,False
+U000784,KibaPelaje64,2024-09-03,perú,lima,lima,,,america/lima,25-31,híbrido/otro,arte digital,telegram,,0,0,1,0,0.506,2026-09-07,inactivo,False
+U000786,BrunoTail2,2022-03-02,estados unidos,california,los ángeles,,,america/los_angeles,18-24,coyote,arte tradicional,tiktok,,6,18,0,0,0.272,2026-10-19,en_riesgo,False
+U000793,NeoHowl16,2025-09-12,méxico,nuevo león,monterrey,,,america/monterrey,39+,gato,cosplay,discord,,2,5,1,0,0.756,2026-10-23,en_riesgo,False
+U000796,CobreKin70,2026-01-16,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,gato,videojuegos,telegram,,0,0,0,0,0.199,2026-07-21,inactivo,False
+U000797,NubeByte13,2025-02-18,méxico,nuevo león,monterrey,,,america/monterrey,25-31,perro,arte digital,twitter/x,,13,19,1,3,0.627,2026-10-28,activo,False
+U000799,BrumaByte49,2024-06-17,méxico,yucatán,mérida,,,america/merida,18-24,gato,arte digital,tiktok,,0,0,0,0,0.469,2026-08-07,inactivo,False
+U000811,LoboMaya96,2025-07-03,méxico,veracruz,veracruz,,,america/mexico_city,18-24,perro,cosplay,telegram,,9,14,4,0,0.191,2026-11-08,activo,False
+U000812,NovaFox62,2023-11-25,méxico,baja california,tijuana,,,america/tijuana,18-24,lobo,arte digital,facebook,,0,0,0,2,0.312,2026-07-24,inactivo,False
+U000815,RunePelaje67,2026-11-06,méxico,oaxaca,oaxaca,,,america/mexico_city,32-38,conejo,videojuegos,facebook,,7,25,0,0,-0.261,2026-11-06,activo,False
+U000817,NubeKin13,2025-12-11,méxico,cdmx,ciudad de méxico,,,america/mexico_city,25-31,conejo,arte digital,telegram,,0,0,0,2,0.42,2026-08-12,inactivo,False
+U000828,YukiDash87,2025-07-25,méxico,quintana roo,cancún,,,america/cancun,39+,perro,arte digital,telegram,,15,26,0,0,0.02,2026-11-05,activo,False
+U000832,BrumaZac81,2023-07-03,méxico,nuevo león,monterrey,,,america/monterrey,18-24,perro,videojuegos,facebook,,0,0,0,0,0.184,2026-06-26,inactivo,False
+U000856,LoboPelaje83,2024-01-17,perú,lima,lima,,,america/lima,25-31,ave,streaming/contenido,telegram,,14,45,0,0,0.539,2026-11-07,activo,False
+U000858,MikaFang6,2025-04-23,estados unidos,california,los ángeles,,,america/los_angeles,18-24,zorro,arte digital,twitter/x,,0,0,0,2,0.004,2026-10-17,en_riesgo,False
+U000868,RuneFang52,2023-09-23,méxico,nuevo león,monterrey,,,america/monterrey,18-24,gato,convenciones,twitter/x,,9,17,1,0,0.165,2026-11-03,activo,False
+U000884,NeoPelaje43,2022-11-28,méxico,baja california,tijuana,,,america/tijuana,32-38,zorro,arte digital,twitter/x,,6,23,0,0,-0.019,2026-10-21,en_riesgo,False
+U000889,AshCh'a85,2024-08-14,méxico,guanajuato,león,,,america/mexico_city,18-24,gato,arte tradicional,discord,,14,45,0,5,-0.428,2026-10-10,en_riesgo,False
+U000900,KibaPelaje79,2025-08-27,méxico,cdmx,ciudad de méxico,,,america/mexico_city,25-31,dragón,música,facebook,,0,0,0,0,0.391,2026-07-29,inactivo,False
+U000908,ÁmbarInk25,2024-05-19,méxico,jalisco,guadalajara,,,america/mexico_city,18-24,lobo,streaming/contenido,tiktok,,15,20,0,0,0.117,2026-11-09,activo,False
+U000916,FlareClaw54,2024-07-19,méxico,quintana roo,cancún,,,america/cancun,18-24,zorro,escritura/historias,facebook,,31,83,0,0,0.013,2026-11-04,activo,False
+U000928,ZorriByte1,2025-09-05,méxico,puebla,puebla,,,america/mexico_city,18-24,gato,arte digital,facebook,,0,0,0,1,-0.037,2026-08-25,inactivo,False
+U000957,NeoMaya73,2025-05-28,méxico,oaxaca,oaxaca,,,america/mexico_city,18-24,lobo,fursuit,facebook,,2,2,0,2,0.784,2026-10-01,en_riesgo,False
+U000965,FlareHowl71,2023-12-23,méxico,querétaro,querétaro,,,america/mexico_city,25-31,conejo,arte tradicional,telegram,,2,2,0,1,0.348,2026-09-17,en_riesgo,False
+U000966,LunaArt83,2023-03-21,méxico,quintana roo,cancún,,,america/cancun,32-38,perro,arte digital,telegram,,8,15,0,3,0.173,2026-10-02,en_riesgo,False
+U000969,BrumaDash23,2026-06-06,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,gato,música,twitter/x,,0,0,0,0,0.138,2026-07-30,inactivo,False
+U000972,LunaFang88,2025-04-06,méxico,yucatán,mérida,,,america/merida,18-24,lobo,convenciones,facebook,,2,4,4,0,-0.247,2026-10-03,en_riesgo,False
+U000978,TalaPaw76,2022-03-07,argentina,buenos aires,buenos aires,,,america/argentina/buenos_aires,18-24,husky,convenciones,tiktok,,3,3,2,0,0.168,2026-10-25,en_riesgo,False
+U000983,NubeDash49,2025-01-04,méxico,querétaro,querétaro,,,america/mexico_city,18-24,lobo,videojuegos,telegram,,3,8,0,0,0.103,2026-09-25,en_riesgo,False
+U000994,CobrePelaje66,2023-03-23,méxico,tabasco,villahermosa,,,america/mexico_city,25-31,lobo,escritura/historias,facebook,,6,22,0,0,0.269,2026-10-25,en_riesgo,False
+U000998,TalaFang51,2024-02-09,méxico,puebla,puebla,,,america/mexico_city,25-31,híbrido/otro,escritura/historias,telegram,,0,0,0,0,-0.156,2026-08-23,inactivo,False
+U001006,SolPaw51,2023-07-20,méxico,cdmx,ciudad de méxico,,,america/mexico_city,25-31,lobo,música,telegram,,2,4,0,0,-0.143,2026-09-30,en_riesgo,False
+U001014,OnixArt12,2023-07-17,méxico,nuevo león,monterrey,,,america/monterrey,18-24,dragón,arte digital,facebook,,11,27,0,3,-0.274,2026-11-09,activo,False
+U001021,NovaFox59,2025-04-21,méxico,tabasco,villahermosa,,,america/mexico_city,39+,lobo,cosplay,twitter/x,,0,0,1,0,0.565,2025-12-07,inactivo,False
+U001026,ZorriClaw36,2026-02-10,méxico,querétaro,querétaro,,,america/mexico_city,18-24,ave,fursuit,discord,,2,3,3,0,0.087,2026-09-23,en_riesgo,False
+U001030,TalaClaw65,2025-07-14,méxico,quintana roo,cancún,,,america/cancun,25-31,ave,música,tiktok,,2,6,0,0,0.034,2026-11-06,activo,False
+U001032,CobreArt69,2026-11-08,méxico,cdmx,ciudad de méxico,,,america/mexico_city,25-31,gato,música,tiktok,,21,47,0,0,0.631,2026-11-08,activo,False
+U001036,ÁmbarCh'a50,2024-12-04,méxico,veracruz,veracruz,,,america/mexico_city,18-24,coyote,fursuit,facebook,,0,0,1,0,0.462,2026-02-19,inactivo,False
+U001041,YukiInk5,2023-07-06,méxico,cdmx,ciudad de méxico,,,america/mexico_city,18-24,híbrido/otro,videojuegos,discord,,2,7,0,0,-0.115,2026-09-15,en_riesgo,False
+U001042,FlareFox82,2024-02-17,méxico,querétaro,querétaro,,,america/mexico_city,18-24,lobo,convenciones,discord,,11,24,0,1,-0.003,2026-10-26,activo,False
+U001047,MikaHowl89,2022-10-20,colombia,cundinamarca,bogotá,,,america/bogota,18-24,híbrido/otro,videojuegos,instagram,,5,16,0,0,0.566,2026-11-05,activo,False
+U001048,ZorriCh'a76,2025-02-28,méxico,yucatán,mérida,,,america/merida,39+,coyote,streaming/contenido,instagram,,2,7,0,0,0.226,2026-09-23,en_riesgo,False
+U001062,YukiInk94,2022-08-26,méxico,tabasco,villahermosa,,,america/mexico_city,18-24,gato,fursuit,instagram,,26,42,0,0,0.127,2026-10-30,activo,False

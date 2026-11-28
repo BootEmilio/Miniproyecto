@@ -1,0 +1,9 @@
+{
+  "fecha_procesamiento": "2026-11-28T07:41:47.163015",
+  "usuarios_depurados": 1068,
+  "interacciones_depuradas": 207,
+  "archivos_generados": [
+    "/home/emi/Documentos/Miniproyecto/datos_depurados/usuarios_depurados.csv",
+    "/home/emi/Documentos/Miniproyecto/datos_depurados/interacciones_depuradas.csv"
+  ]
+}
